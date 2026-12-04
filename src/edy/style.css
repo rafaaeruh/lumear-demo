@@ -1,0 +1,46 @@
+.edy-dialog{width:min(34rem,94vw);background:#171717;color:#fafafa;border:1px solid #eee;font:clamp(14px,1.7vw,18px)/1.5 monospace}
+.edy-dialog .book-body{display:grid;grid-template-columns:minmax(80px,32%) 1fr;gap:1em;align-items:center}
+.edy-portrait{aspect-ratio:1;background-size:400% 300%;border-radius:3px;animation:edy-breathe 4.6s ease-in-out infinite}
+.edy-dialog p{min-height:4.5em;margin:0}
+.edy-dialog .book-body>div:last-child{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.4em}
+.edy-dialog button{background:#141414;color:white;border:1px solid white;font:inherit}
+.edy-dialog button:is(:focus-visible,.lumear-pad-focus){color:black;background:white;outline:2px solid white}
+@keyframes edy-breathe{50%{transform:translateY(-1px) rotate(.45deg)}}
+@media(prefers-reduced-motion:reduce){.edy-portrait{animation:none}}
+.edy-announcement{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.memory-scene{width:min(47rem,94vw);max-height:92dvh;overflow:auto}
+.memory-scene .book-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.memory-frame{position:relative;overflow:hidden;border-radius:2px}
+.memory-frame .edy-portrait,.memory-fragment{background-size:400% 300%;aspect-ratio:1}
+.memory-fragment{position:absolute;right:0;bottom:0;width:43%;mask-image:radial-gradient(ellipse,#000 47%,transparent 73%)}
+.memory-frame .edy-portrait{position:relative}
+.memory-scene[data-quiet=true] .edy-portrait{animation:none;transform:scale(1.035)}
+.memory-scene[data-quiet=true]:not(.still) [data-tear=true]{animation:edy-lower-head 1.8s ease-out both}
+@keyframes edy-lower-head{from{transform:scale(1.035) translateY(-1.5%)}to{transform:scale(1.035) translateY(.4%)}}
+.memory-scene.still .edy-portrait{transform:none}
+/* Only the eyes of the closed-eye drawing overlay the matching upward gaze. */
+.memory-frame [data-blink=true]::before{content:'';position:absolute;inset:0;background-image:inherit;background-size:400% 300%;background-position:66.6667% 0;transform:translate(1.4%,-5.9%);mask-image:radial-gradient(ellipse 6% 3% at 44% 45%,black 65%,transparent),radial-gradient(ellipse 6% 3% at 65% 43%,black 65%,transparent);opacity:0;animation:edy-memory-blink 5.2s infinite}
+@keyframes edy-memory-blink{0%,84%,88%,100%{opacity:0}85%,87%{opacity:1}}
+.memory-scene .edy-portrait[data-tear=true]::after{content:'';position:absolute;left:63%;top:54%;width:1%;height:3%;border-radius:50%;background:#f9f7f0;animation:edy-tear 2.8s ease-in both}
+@keyframes edy-tear{0%{opacity:0}25%{opacity:.85}100%{transform:translate(-2px,1.5em);opacity:0}}
+.memory-scene.still *,.memory-scene.still *::after{animation:none!important}
+#stage.large~dialog.edy-dialog,body:has(.large#stage) dialog.edy-dialog{font-size:1.35rem}
+@media(max-width:520px){.memory-scene .book-body{grid-template-columns:1fr}.memory-frame{width:min(45vw,26vh);margin:auto}}
+
+#game canvas{transition:transform 1.2s ease-out}
+body:has(.memory-scene[open]:not(.still)) #game canvas{transform:scale(1.08);transition-duration:2.8s}
+.memory-scene::backdrop{background:rgba(12,12,19,.52)}
+.memory-scene .book-head{flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){#game canvas,body:has(.memory-scene[open]) #game canvas{transform:none;transition:none}}
+
+.memory-scene[data-beat=arrival] .memory-frame::after{content:'';position:absolute;inset:9%;pointer-events:none;background:radial-gradient(circle at 12% 48%,#fff2c0 0 2px,transparent 3px),radial-gradient(circle at 78% 11%,#ead9a8 0 1px,transparent 3px),radial-gradient(circle at 82% 87%,#fff4cf 0 2px,transparent 4px);animation:edy-orbit 6s ease-in-out both}
+@keyframes edy-orbit{from{opacity:0;transform:rotate(-26deg)}40%{opacity:1}to{opacity:0;transform:rotate(24deg)}}
+body:has(#stage.reduced) dialog.discovery .edy-portrait{animation:none}
+
+dialog.book.edy-dialog,dialog.book.edy-dialog .book-head,dialog.book.edy-dialog .book-body{background:#121212;color:#f4f4f4;border-color:#eee;font-family:monospace}
+dialog.book.edy-dialog h2{font-family:inherit;letter-spacing:normal}
+dialog.book.edy-dialog button{color:white;background:#111;border:1px solid #eee;font:inherit}
+dialog.book.edy-dialog button:is(:hover,:focus-visible,.lumear-pad-focus){background:white;color:#111;outline:2px solid white;outline-offset:2px}
+dialog.book.edy-dialog .lumear-pad-focus{outline-color:white!important}
+.memory-scene p{white-space:pre-line}

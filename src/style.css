@@ -1,0 +1,458 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #181423;
+  color: #fff2db;
+  font-family: Georgia, serif;
+}
+#stage {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: min(100vw, 177.778dvh);
+  height: min(100dvh, 56.25vw);
+  overflow: hidden;
+  container-type: inline-size;
+  background: #312842;
+}
+#game,
+#title {
+  position: absolute;
+  inset: 0;
+}
+canvas {
+  width: 100% !important;
+  height: 100% !important;
+  image-rendering: pixelated;
+}
+#title {
+  background: #fbf9f7;
+  color: #161616;
+  overflow: hidden;
+  user-select: none;
+}
+#title-logo, #title-explorer { position:absolute; pointer-events:none; user-select:none; object-fit:contain; }
+#title-logo { left:26.3158%; top:.850%; width:47.2488%; height:24.654%; }
+#title-explorer { left:27%; top:25.292%; width:46%; height:61.423%; transform-origin:50% 100%; animation: explorer-breath 5.8s ease-in-out infinite; }
+.title-signature {
+  position:absolute;
+  right:26%;
+  bottom:15%;
+  color:#6b6562;
+  font:italic clamp(11px, 1.45cqw, 24px)/1 Georgia, serif;
+  transform:rotate(-6deg);
+  pointer-events:none;
+}
+@keyframes explorer-breath { 0%,100% {transform:translateY(0) scale(1);} 50% {transform:translateY(-.15cqw) scale(1.006,1.012);} }
+#title-logo { animation: title-float 6s ease-in-out infinite; }
+@keyframes title-float { 50% { transform:translateY(.12cqw); } }
+.reduced #title-logo, .reduced #title-explorer {animation:none;}
+@media(prefers-reduced-motion:reduce){#title-logo,#title-explorer{animation:none;}}
+nav,
+.panel {
+  background: #2a2239ed;
+  outline: 1px solid #8d798d;
+  outline-offset: -5px;
+  border: 1px solid #d2bca5;
+  box-shadow: 0 4px 12px #20192e55;
+  padding: 1.5cqw;
+}
+nav {
+  position: absolute;
+  top: 52%;
+  width: 25%;
+  min-width: 180px;
+}
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+}
+nav button,
+.panel button {
+  display: block;
+  width: 100%;
+  padding: 0.55em 0.8em;
+  font-size: clamp(13px, 1.55cqw, 25px);
+}
+button:disabled {
+  opacity: 0.43;
+  cursor: default;
+}
+nav button:focus,
+.panel button:focus,
+nav button:hover:enabled,
+.panel button:hover {
+  outline: 1px solid #c3a58c88;
+  background: #544252;
+  color: #ffe5a9;
+}
+nav button:focus:before {
+  content: "✦";
+  position: absolute;
+  left: 2.5cqw;
+}
+.rule {
+  position: absolute;
+  left: 4%;
+  width: 92%;
+  border-top: 1px solid #d4c0b866;
+}
+.rule i {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, -55%);
+  color: #f2d2aa;
+  font-style: normal;
+  font-size: 1.3cqw;
+}
+.top {
+  top: 5%;
+}
+.bottom {
+  bottom: 10%;
+}
+footer {
+  position: absolute;
+  bottom: 3%;
+  display: flex;
+  gap: 2em;
+  font: clamp(10px, 1cqw, 15px) system-ui;
+  color: #eee0d8;
+}
+kbd {
+  padding: 1px 5px;
+  border: 1px solid #b4a2b0;
+  border-radius: 3px;
+  font: inherit;
+}
+#menu,
+#touch button {
+  background: #30263ed9;
+  border: 1px solid #e6d2c6;
+  padding: 0.4em 0.8em;
+}
+#menu {
+  position: absolute;
+  right: 2%;
+  top: 4%;
+  font-size: 20px;
+}
+#region {
+  position: absolute;
+  top: 8%;
+  width: 100%;
+  text-align: center;
+  pointer-events: none;
+  text-shadow: 0 1px 5px black;
+  font-size: 2.2cqw;
+  transition: opacity 0.4s;
+}
+#overlay {
+  position: absolute;
+  inset: 0;
+  background: #231b3155;
+  display: grid;
+  place-items: center;
+}
+.panel {
+  width: min(480px, 74%);
+  text-align: center;
+  max-height: 95%;
+  overflow: auto;
+}
+.panel h2 {
+  font-size: clamp(17px, 2.4cqw, 32px);
+  font-weight: normal;
+  margin: 0.35em;
+}
+.panel p {
+  font: clamp(13px, 1.5cqw, 22px)/1.4 system-ui;
+  color: #ecdfdf;
+}
+.dialog {
+  align-self: end;
+  margin-bottom: 3%;
+  width: 88%;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 2%;
+  cursor: pointer;
+}
+.dialog img {
+  width: 10%;
+  image-rendering: pixelated;
+}
+.dialog strong {
+  color: #ffe2aa;
+}
+.dialog p {
+  margin: 0.5em 0;
+}
+.dialog small {
+  margin-left: auto;
+}
+#touch {
+  position: absolute;
+  inset: auto 0 2.2% 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding: 0 3.2%;
+  pointer-events: none;
+  text-align: center;
+}
+#touch button {
+  pointer-events: auto;
+  touch-action: none;
+}
+#mobile-controls,
+.touch-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+#mobile-controls {
+  align-items: center;
+}
+#mobile-hint {
+  font: 600 0.92rem/1.1 system-ui;
+  color: #f6e6d4;
+  text-shadow: 0 1px 4px #000;
+  letter-spacing: 0.04em;
+  opacity: 0.92;
+}
+#joystick {
+  position: relative;
+  width: 172px;
+  height: 172px;
+  pointer-events: auto;
+  touch-action: none;
+  filter: drop-shadow(0 10px 26px #0007);
+}
+#joystick .joy-ring,
+#joystick .joy-face,
+#joystick-thumb {
+  position: absolute;
+  border-radius: 50%;
+}
+#joystick .joy-ring {
+  inset: 0;
+  background: radial-gradient(circle at 35% 30%, #7f6e92dd, #3b304bdd 68%, #261d31e8 100%);
+  border: 2px solid #ebd8c8c7;
+  box-shadow: inset 0 0 0 8px #ffffff10, inset 0 -18px 32px #00000038;
+}
+#joystick .joy-face {
+  inset: 14px;
+  background: radial-gradient(circle at 35% 30%, #5e5370cc, #352a43de 75%, #271f32ee 100%);
+  border: 1px solid #f7ead877;
+}
+#joystick-thumb {
+  left: 50%;
+  top: 50%;
+  width: 72px;
+  height: 72px;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle at 30% 28%, #fff6e9, #ecd6c4 40%, #bf92b4 74%, #7d628e 100%);
+  border: 2px solid #fff1e3bb;
+  box-shadow: 0 8px 16px #00000030, inset 0 2px 8px #fff7;
+  transition: transform 0.06s linear;
+}
+#joystick.active #joystick-thumb {
+  transition: none;
+}
+.touch-actions {
+  align-items: end;
+}
+#touch .action-pill {
+  min-width: 118px;
+  min-height: 86px;
+  padding: 0.85rem 1.1rem;
+  border-radius: 1.55rem;
+  background: linear-gradient(180deg, #4a3d58eb, #2e243add);
+  border: 1px solid #efe0d1;
+  color: #fff6ee;
+  font: 700 1.02rem/1 system-ui;
+  letter-spacing: 0.02em;
+  box-shadow: 0 8px 20px #0004, inset 0 1px 0 #ffffff30;
+}
+#touch .action-pill:active {
+  transform: translateY(1px) scale(0.985);
+}
+.large .panel p {
+  font-size: clamp(16px, 2cqw, 28px);
+}
+[hidden] {
+  display: none !important;
+}
+@media (pointer: coarse) {
+  #touch {
+    display: flex;
+  }
+  footer {
+    display: none;
+  }
+  #menu {
+    top: 2.2%;
+    right: 2.6%;
+  }
+}
+@media (pointer: fine) {
+  #touch {
+    display: none;
+  }
+}
+@media (max-width: 640px) and (pointer: coarse) {
+  #touch {
+    padding: 0 3.8% max(8px, env(safe-area-inset-bottom));
+  }
+  #joystick {
+    width: min(42vw, 182px);
+    height: min(42vw, 182px);
+  }
+  #joystick .joy-face {
+    inset: 12px;
+  }
+  #joystick-thumb {
+    width: min(18vw, 72px);
+    height: min(18vw, 72px);
+  }
+  #touch .action-pill {
+    min-width: min(31vw, 128px);
+    min-height: min(24vw, 96px);
+    font-size: 1rem;
+  }
+}
+.completion {position:absolute;inset:0;width:100%;height:100%;z-index:20;border:0;background:#272335;color:#ffedcd;font:1.5rem Georgia,serif;text-align:center;cursor:pointer;opacity:0}
+.completion[hidden]{display:none}
+
+/* The original monochrome artwork is composed into independent layers. */
+#title #choices {position:absolute; left:15.67%; right:15.31%; top:87.35%; width:auto; min-width:0; height:9.35%; padding:0; margin:0; display:flex; align-items:stretch; justify-content:space-between; gap:5.8%; background:none; border:0; outline:0; box-shadow:none;}
+#title #choices button {position:relative; flex:1; min-width:0; height:100%; padding:0; border:0; background:var(--menu-art) center/100% 100% no-repeat; color:transparent; outline:0; touch-action:manipulation; -webkit-tap-highlight-color:transparent;}
+#title #choices button:disabled {opacity:.40;}
+#title #choices button:focus-visible, #title #choices button:hover:enabled {filter:contrast(1.15); outline:1px solid #222; outline-offset:2px;}
+#title #choices button:focus:before {content:none;}
+#title #choices button:active:enabled {transform:translateY(1px);}
+/* Compact controls, sized relative to the playable 16:9 surface. */
+#joystick {width:clamp(65px,18cqw,120px); height:clamp(65px,18cqw,120px);}
+#joystick .joy-face {inset:9%;}
+#joystick-thumb {width:43%; height:43%;}
+#touch .action-pill {min-width:clamp(65px,15cqw,94px); min-height:clamp(43px,9cqw,58px); padding:5px 9px; font-size:clamp(11px,2.5cqw,14px); border-radius:15px;}
+#mobile-hint {font-size:clamp(10px,2cqw,13px);}
+#mobile-controls,.touch-actions {gap:4px;}
+#touch {display:none; padding-bottom:0;}
+.touch-device #touch:not([hidden]) {display:flex;}
+#joystick, #touch button {user-select:none; -webkit-tap-highlight-color:transparent;}
+
+/* Fullscreen keeps the original art ratio and leaves all document dialogs usable. */
+html:fullscreen,html:-webkit-full-screen {background:#181423;}
+/* Quiet, aligned HUD shortcuts: small visible icons, generous invisible hit areas. */
+#stage {--shortcut-hit:36px;--shortcut-gap:14px;--shortcut-edge:max(12px,2%,env(safe-area-inset-right));--shortcut-top:max(8px,2.5%,env(safe-area-inset-top));}
+#menu,#fullscreen-short {
+  position:absolute;top:var(--shortcut-top);width:var(--shortcut-hit);height:var(--shortcut-hit);
+  display:grid;place-items:center;z-index:8;padding:0;border:0;border-radius:9px;
+  background:transparent;color:#fff8ef;touch-action:manipulation;
+  -webkit-tap-highlight-color:transparent;
+}
+#menu {right:var(--shortcut-edge);}
+#fullscreen-short {right:calc(var(--shortcut-edge) + var(--shortcut-hit) + var(--shortcut-gap));}
+#menu::before,#fullscreen-short::before {
+  content:"";position:absolute;inset:5px;border-radius:7px;background:#2d253b80;
+  border:1px solid #fff3df30;transition:background .15s,border-color .15s;
+  pointer-events:none;
+}
+#menu svg,#fullscreen-short svg {position:relative;width:16px;height:16px;filter:drop-shadow(0 1px 1px #211a30);pointer-events:none;}
+#menu:hover::before,#fullscreen-short:hover::before,#menu:focus-visible::before,#fullscreen-short:focus-visible::before {background:#332940d9;border-color:#fff3df99;}
+#menu:focus-visible,#fullscreen-short:focus-visible {outline:2px solid #fff0d7;outline-offset:1px;}
+#menu:active::before,#fullscreen-short:active::before {background:#332940ef;}
+#menu[hidden] + #fullscreen-short,#stage:has(#overlay:not([hidden])) #fullscreen-short,#stage:has(#touch[hidden]) #fullscreen-short,#stage:has(#overlay:not([hidden])) #menu,#stage:has(#touch[hidden]) #menu {display:none;}
+#stage #mission-hud {max-width:min(72%,calc(100% - var(--shortcut-edge) - 2 * var(--shortcut-hit) - var(--shortcut-gap) - 24px));}
+#fullscreen-notice {position:absolute;z-index:30;bottom:8%;left:50%;transform:translateX(-50%);width:max-content;max-width:90%;padding:9px 14px;border:1px solid #e6d2c6;border-radius:8px;background:#30263ef5;color:#fff2db;text-align:center;font:13px/1.4 system-ui;pointer-events:none;}
+#stage:fullscreen {margin:auto;}
+@media (pointer:coarse){#stage{--shortcut-hit:44px;--shortcut-gap:14px;}#menu::before,#fullscreen-short::before{inset:8px;}}
+.touch-device {--shortcut-hit:44px;}
+#stage.touch-device {--shortcut-hit:44px;}
+#stage.touch-device #menu::before,#stage.touch-device #fullscreen-short::before {inset:8px;}
+@media (prefers-reduced-motion:reduce){#menu::before,#fullscreen-short::before{transition:none;}}
+
+/* Only shown when menu audio needs a gesture or is still loading. */
+#music-start {position:absolute;z-index:3;left:3%;top:4%;display:flex;align-items:center;gap:5px;padding:8px 10px;min-height:36px;border:1px solid #837d7550;border-radius:8px;background:#fbf9f7b8;color:#514d49;font:500 clamp(11px,1.2cqw,16px)/1 system-ui;touch-action:manipulation;cursor:pointer;}
+#music-start:hover,#music-start:focus-visible {border-color:#514d49;background:#f0ede8;}
+.touch-device #music-start {min-height:44px;}
+@media(max-width:500px) and (orientation:portrait){#music-start {left:2%;top:2%;padding:5px;min-height:30px;font-size:10px;}}
+
+/* A one-time-per-launch welcome, outside the fixed-ratio game surface. */
+#experimental-welcome {position:fixed;inset:0;margin:auto;width:min(100%,100vw);height:100dvh;max-width:none;max-height:none;border:0;padding:max(20px,env(safe-area-inset-top)) max(22px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(22px,env(safe-area-inset-left));background:#fbf9f7;color:#373431;text-align:center;overflow:auto;overscroll-behavior:contain;}
+#experimental-welcome[open] {display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:clamp(9px,2dvh,20px);animation:welcome-appear .35s ease-out;}
+#experimental-welcome::backdrop {background:#fbf9f7;}
+#experimental-welcome .welcome-mark {font:clamp(30px,8dvh,64px)/1 Georgia,serif;color:#71675e;}
+#experimental-welcome .welcome-kicker {font:600 11px/1.4 system-ui;letter-spacing:.20em;color:#706a64;margin:0;}
+#experimental-welcome h1 {font:normal clamp(23px,4.6vw,39px)/1.18 Georgia,serif;max-width:560px;margin:0;}
+#experimental-welcome #welcome-description {font:clamp(14px,2.6vw,17px)/1.65 system-ui;max-width:460px;margin:0;color:#59534d;}
+#experimental-welcome #welcome-enter {min-height:48px;margin-top:5px;padding:13px 24px;border-radius:5px;border:1px solid #292725;background:#393633;color:#fffaf3;font:600 15px/1.2 system-ui;touch-action:manipulation;}
+#experimental-welcome #welcome-enter span {margin-left:10px;}
+#experimental-welcome #welcome-enter:hover {background:#57514c;}
+#experimental-welcome #welcome-enter:focus-visible {outline:2px solid #655f58;outline-offset:4px;}
+#experimental-welcome .welcome-foot {font:12px/1.5 system-ui;color:#716b65;margin:0;}
+@keyframes welcome-appear {from{opacity:0;}to{opacity:1;}}
+@media(max-height:420px){#experimental-welcome[open]{gap:8px;}#experimental-welcome .welcome-mark{font-size:26px;}#experimental-welcome h1{font-size:23px;}#experimental-welcome #welcome-description{line-height:1.45;}#experimental-welcome .welcome-foot{font-size:11px;}}
+@media(prefers-reduced-motion:reduce){#experimental-welcome[open]{animation:none;}}
+
+/* Keep the mobile interaction button above bottom-right hosting overlays. */
+#stage.touch-device #touch .touch-actions { margin-bottom: clamp(40px, 10cqw, 72px); }
+
+#door-fade{position:absolute;inset:0;background:#292035;pointer-events:none;opacity:0;z-index:12}
+
+/* Lumear menu system — monochrome RPG panels, inspired by OMORI.
+   Scope only external navigation: workshop, lesson activities and PDF stay unchanged. */
+#stage:focus {outline:none}
+#overlay:has(>.panel){background:rgba(0,0,0,.60);z-index:12}
+#overlay>.panel:not(.lumear-options){width:min(610px,88%);max-height:94%;overflow:auto;background:#101010;color:#fff;border:3px solid #fff;outline:2px solid #101010;outline-offset:0;box-shadow:none;border-radius:0;text-align:left;padding:clamp(10px,2cqw,24px);font:clamp(12px,1.6cqw,19px)/1.35 'Courier New',monospace;scrollbar-color:#aaa #101010}
+#overlay>.panel:not(.lumear-options) h2{font:bold clamp(17px,2.5cqw,28px)/1.2 'Courier New',monospace;letter-spacing:.06em;text-transform:uppercase;text-align:left;margin:0 0 .6em;padding-bottom:.45em;border-bottom:2px solid #fff}
+#overlay>.panel:not(.lumear-options) p{font:inherit;font-size:.86em;color:#ddd;margin:.35em 0 .8em;line-height:1.45;white-space:pre-line}
+#overlay>.panel:not(.lumear-options) button{position:relative;display:block;width:100%;min-height:2em;text-align:left;padding:.35em .7em .35em 1.6em;margin:2px 0;border:0;border-radius:0;outline:none;background:#101010;color:white;font:inherit;box-shadow:none}
+#overlay>.panel:not(.lumear-options) button:is(:focus,:hover:enabled,.lumear-pad-focus){background:#fff;color:#101010;outline:none!important;box-shadow:none!important}
+#overlay>.panel:not(.lumear-options) button:is(:focus,:hover:enabled,.lumear-pad-focus)::before{content:'▸';position:absolute;left:.5em;top:.35em;color:inherit}
+#title #choices{left:12%;right:12%;top:87.1%;height:9%;gap:clamp(5px,1.2cqw,15px);align-items:stretch}
+#title #choices button{font:bold clamp(11px,1.7cqw,22px)/1.1 'Courier New',monospace;letter-spacing:.03em;text-transform:uppercase;white-space:normal;background:#101010;color:#fff;border:2px solid #fff;outline:2px solid #101010;outline-offset:0;border-radius:0;padding:.25em .3em;box-shadow:none;filter:none}
+#title #choices button:disabled{opacity:.42}
+#title #choices button:is(:focus,:hover:enabled,.lumear-pad-focus){background:#fff;color:#101010;border-color:#101010;outline:2px solid #101010!important;outline-offset:2px!important;box-shadow:none!important;filter:none}
+#title #choices button:is(:focus,:hover:enabled,.lumear-pad-focus)::before{content:'▸ ';position:static;color:inherit}
+#experimental-welcome{background:#101010;color:#fff;font-family:'Courier New',monospace}
+#experimental-welcome::backdrop{background:#101010}
+#experimental-welcome :is(.welcome-mark,.welcome-kicker,.welcome-foot,#welcome-description){color:#ddd;font-family:'Courier New',monospace}
+#experimental-welcome h1{color:white;font-family:'Courier New',monospace;font-weight:bold}
+#experimental-welcome #welcome-enter{background:#101010;color:white;border:2px solid white;border-radius:0;font-family:'Courier New',monospace}
+#experimental-welcome #welcome-enter:is(:focus,:hover,.lumear-pad-focus){background:white;color:#101010;outline:2px solid white!important;outline-offset:3px!important;box-shadow:none!important}
+dialog.book.lumear-game-menu{background:#101010;color:#fff;border:3px solid white;outline:2px solid #101010;outline-offset:0;border-radius:0;box-shadow:none;font:clamp(12px,1.6vw,17px)/1.4 'Courier New',monospace;scrollbar-color:#aaa #101010}
+dialog.book.lumear-game-menu::backdrop{background:#000a}
+dialog.book.lumear-game-menu .book-head{background:#101010;border-bottom:2px solid white;gap:12px}
+dialog.book.lumear-game-menu :is(h2,h3){font-family:'Courier New',monospace;font-weight:bold;text-transform:uppercase;color:white}
+dialog.book.lumear-game-menu button{font:inherit;background:#101010;color:#fff;border:1px solid #fff;border-radius:0;box-shadow:none}
+dialog.book.lumear-game-menu button:is(:focus,:hover:enabled,.lumear-pad-focus){background:white;color:#101010;outline:none!important;box-shadow:none!important}
+dialog.book.lumear-game-menu :is(.atlas-card,.lesson-entry,.npc-entry,.release){background:#101010;border-color:#777;color:white;border-radius:0}
+dialog.book.lumear-game-menu :is(small,.atlas-future,.notice){color:#ddd}
+dialog.book.city-pause .book-body>button{display:block;width:100%;text-align:left;margin:4px 0;padding:.55em .8em}
+@media(max-height:450px){#overlay>.panel:not(.lumear-options){padding:8px 12px}#overlay>.panel:not(.lumear-options) button{min-height:1.7em;padding-top:.25em;padding-bottom:.25em}}
+
+/* Title selection: immediate contrast, motion only on position and shadow. */
+#title #choices button{transition:transform 150ms ease-out,box-shadow 150ms ease-out;transform:translateY(0);padding-inline:1.05em;}
+#title #choices button::before{content:'▸';position:absolute;left:.28em;top:50%;transform:translate(-3px,-50%);opacity:0;transition:opacity 120ms ease-out,transform 150ms ease-out;pointer-events:none}
+#title #choices button:is(:focus,:hover:enabled,.lumear-pad-focus){transform:translateY(-2px);box-shadow:0 3px 0 #101010!important}
+#title #choices button:is(:focus,:hover:enabled,.lumear-pad-focus)::before{content:'▸';position:absolute;left:.28em;top:50%;transform:translate(0,-50%);opacity:1}
+#title #choices button:active:enabled{transform:translateY(0)}
+.reduced #title #choices button,.reduced #title #choices button::before{transition:none;transform:none}
+.reduced #title #choices button::before,.reduced #title #choices button:is(:focus,:hover:enabled,.lumear-pad-focus)::before{transform:translateY(-50%)}
+@media(prefers-reduced-motion:reduce){#title #choices button,#title #choices button::before{transition:none}#title #choices button:is(:focus,:hover:enabled,.lumear-pad-focus){transform:none}}
+
+.reduced #title #choices button:is(:focus,:hover:enabled,.lumear-pad-focus){transform:none}
+
+/* Demo — apresentação discreta, integrada ao menu original. */
+.demo-mark{position:absolute;top:4%;left:4%;color:#242424;font:bold clamp(9px,1.4cqw,17px)/1.35 'Courier New',monospace;letter-spacing:.08em;text-align:left;pointer-events:none}
+.demo-ending .book-body{text-align:center;display:flex;flex-direction:column;gap:12px}.demo-ending-star{font-size:3rem;color:#e8c783;margin:0}.demo-ending-note{opacity:.85}.demo-ending .book-body button{width:100%}

@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "notes": "Demo do Capítulo I: dez composições sintetizadas para o Lumear; revisão auditiva e de direitos dos demais recursos pendente.",
+  "world": {
+    "title": "title",
+    "village": "village",
+    "forest": "forest",
+    "clearing": "forest",
+    "discovery": "forest",
+    "lake": "lake",
+    "bridge": "lake",
+    "grove": "grove",
+    "interior-0": "village",
+    "interior-1": "village",
+    "interior-2": "edy",
+    "interior-3": "forest",
+    "interior-4": "edy",
+    "interior-5": "village",
+    "interior-6": "study",
+    "interior-7": "workshop",
+    "interior-8": "study",
+    "ending": "ending"
+  },
+  "interactions": {
+    "guard": "edy",
+    "workshop": "workshop",
+    "reading": "study",
+    "activity": "workshop",
+    "completion": "ending",
+    "circuit": "workshop",
+    "robot-game": "workshop",
+    "gear-game": "workshop",
+    "code-game": "workshop"
+  },
+  "tracks": [
+    {
+      "id": "title",
+      "title": "Antes da Luz",
+      "status": "em uso",
+      "file": "audio/title.mp3",
+      "durationSeconds": 76,
+      "bytes": 910472,
+      "uses": [
+        "Menu principal"
+      ],
+      "source": "Composição e síntese geradas para Lumear — Volume I",
+      "encoding": "MP3 96 kbps estéreo",
+      "gitBlobSha": "4e296ec4d054f88d183f88b2a6721fdf0918c1b7"
+    },
+    {
+      "id": "village",
+      "title": "Pequenos Começos",
+      "status": "em uso",
+      "file": "audio/village.mp3",
+      "durationSeconds": 61,
+      "bytes": 736525,
+      "uses": [
+        "Vila",
+        "Casa do Explorador",
+        "Casa de Luma",
+        "Cafeteria"
+      ],
+      "source": "Composição e síntese geradas para Lumear — Volume I",
+      "encoding": "MP3 96 kbps estéreo",
+      "gitBlobSha": "bf78ddf3b85b6648b4f0455ea5ce3b2897abf25a"
+    },
+    {
+      "id": "forest",
+      "title": "Entre as Folhas",
+      "status": "em uso",
+      "file": "audio/forest.mp3",
+      "durationSeconds": 58,
+      "bytes": 692171,
+      "uses": [
+        "Floresta",
+        "Clareira",
+        "Caminho das Descobertas",
+        "Gabinete de Pipo"
+      ],
+      "source": "Composição e síntese geradas para Lumear — Volume I",
+      "encoding": "MP3 96 kbps estéreo",
+      "gitBlobSha": "6ebedcc6ecdae00429a66f51841685837fd3e81a"
+    },
+    {
+      "id": "lake",
+      "title": "O Silêncio da Água",
+      "status": "em uso",
+      "file": "audio/lake.mp3",
+      "durationSeconds": 85,
+      "bytes": 1017616,
+      "uses": [
+        "Lago",
+        "Ponte"
+      ],
+      "source": "Composição e síntese geradas para Lumear — Volume I",
+      "encoding": "MP3 96 kbps estéreo",
+      "gitBlobSha": "b1cc100900c3878d8c1e8aba64cfe92630c42c64"
+    },
+    {
+      "id": "study",
+      "title": "Ecos do Conhecimento",
+      "status": "em uso",
+      "file": "audio/study.mp3",
+      "durationSeconds": 65,
+      "bytes": 786640,
+      "uses": [
+        "Biblioteca",
+        "Observatório",
+        "Leitura"
+      ],
+      "source": "Composição e síntese geradas para Lumear — Volume I",
+      "encoding": "MP3 96 kbps estéreo",
+      "gitBlobSha": "858e16b8b381304b9427b3252cc321e57a7768d1"
+    },
+    {
+      "id": "workshop",
+      "title": "Engrenagens da Mente",
+      "status": "em uso",
+      "file": "audio/workshop.mp3",
+      "durationSeconds": 54,
+      "bytes": 653296,
+      "uses": [
+        "Oficina",
+        "Computador virtual",
+        "Atividades e desafios"
+      ],
+      "source": "Composição e síntese geradas para Lumear — Volume I",
+      "encoding": "MP3 96 kbps estéreo",
+      "gitBlobSha": "20b9ed926bbb344708313c0bac50dc4900fb2563"
+    },
+    {
+      "id": "edy",
+      "title": "Alguém que Esqueci",
+      "status": "em uso",
+      "file": "audio/edy.mp3",
+      "durationSeconds": 89,
+      "bytes": 1064559,
+      "uses": [
+        "Casa de Bento",
+        "Casa das Flores",
+        "Guardião",
+        "Diálogos especiais de Edy"
+      ],
+      "source": "Composição e síntese geradas para Lumear — Volume I",
+      "encoding": "MP3 96 kbps estéreo",
+      "gitBlobSha": "7e88ae5d7eacdf7bc3ff1a74ef9b21a34f5ed19d"
+    },
+    {
+      "id": "grove",
+      "title": "Pequenas Conquistas",
+      "status": "em uso",
+      "file": "audio/grove.mp3",
+      "durationSeconds": 70,
+      "bytes": 843951,
+      "uses": [
+        "Bosque das Pequenas Conquistas"
+      ],
+      "source": "Composição e síntese geradas para Lumear — Volume I",
+      "encoding": "MP3 96 kbps estéreo",
+      "gitBlobSha": "c8256010d8aa8a1130babeb114dac1839281ac64"
+    },
+    {
+      "id": "stone",
+      "title": "A Primeira Lembrança",
+      "status": "em uso",
+      "file": "audio/stone.mp3",
+      "durationSeconds": 85,
+      "bytes": 1017617,
+      "uses": [
+        "Cena da primeira lembrança"
+      ],
+      "source": "Composição e síntese geradas para Lumear — Volume I",
+      "encoding": "MP3 96 kbps estéreo",
+      "gitBlobSha": "c5e9cd4ff949f01e349688e560ced7e81b19a49d"
+    },
+    {
+      "id": "ending",
+      "title": "Ainda Há um Caminho",
+      "status": "em uso",
+      "file": "audio/ending.mp3",
+      "durationSeconds": 73,
+      "bytes": 875920,
+      "uses": [
+        "Conclusão das aulas",
+        "Tema disponível para futuro encerramento da demo"
+      ],
+      "source": "Composição e síntese geradas para Lumear — Volume I",
+      "encoding": "MP3 96 kbps estéreo",
+      "gitBlobSha": "44e5b43c83b2c1b93311621f4fec4df4b4115c23"
+    }
+  ]
+}

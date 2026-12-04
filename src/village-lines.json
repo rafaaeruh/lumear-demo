@@ -1,0 +1,1416 @@
+{
+  "Luma": [
+    {
+      "id": "Luma-01",
+      "category": "acolhimento",
+      "text": "Pus mais uma xícara na mesa."
+    },
+    {
+      "id": "Luma-02",
+      "category": "acolhimento",
+      "text": "Entra pela sombra. O calçamento pega sol a manhã inteira."
+    },
+    {
+      "id": "Luma-03",
+      "category": "acolhimento",
+      "text": "Quer levar um bolinho para a caminhada?"
+    },
+    {
+      "id": "Luma-04",
+      "category": "acolhimento",
+      "text": "Tem um casaco no encosto, se esfriar."
+    },
+    {
+      "id": "Luma-05",
+      "category": "acolhimento",
+      "text": "Separei o pedaço com mais goiabada para você."
+    },
+    {
+      "id": "Luma-06",
+      "category": "acolhimento",
+      "text": "A toalha ainda está morna do varal. Senta aqui."
+    },
+    {
+      "id": "Luma-07",
+      "category": "acolhimento",
+      "text": "O portão range mesmo. É assim que eu sei que chegou visita."
+    },
+    {
+      "id": "Luma-08",
+      "category": "acolhimento",
+      "text": "Pode deixar as botas na entrada. A casa gosta de pés descalços."
+    },
+    {
+      "id": "Luma-09",
+      "category": "humor",
+      "text": "Minha massa cresceu tanto que levantou o pano para espiar."
+    },
+    {
+      "id": "Luma-10",
+      "category": "humor",
+      "text": "A chaleira assobiou e eu respondi “já vou”."
+    },
+    {
+      "id": "Luma-11",
+      "category": "humor",
+      "text": "Meu avental anda distribuindo farinha pela vila."
+    },
+    {
+      "id": "Luma-12",
+      "category": "humor",
+      "text": "Dobrei o lençol em quatro. Ele preferia continuar sendo uma nuvem."
+    },
+    {
+      "id": "Luma-13",
+      "category": "humor",
+      "text": "Achei minha lista de compras no pote de arroz. Esqueci o arroz."
+    },
+    {
+      "id": "Luma-14",
+      "category": "humor",
+      "text": "O gato se instalou no meu novelo. Estou tricotando em volta dele."
+    },
+    {
+      "id": "Luma-15",
+      "category": "humor",
+      "text": "Errei o ponto do pão e acertei uma torrada excelente."
+    },
+    {
+      "id": "Luma-16",
+      "category": "humor",
+      "text": "Fiz uma torta tão pequena que a receita inteira cabe num pires."
+    },
+    {
+      "id": "Luma-17",
+      "category": "curiosidade",
+      "text": "A sombra da cozinha chega primeiro que o cheiro do almoço."
+    },
+    {
+      "id": "Luma-18",
+      "category": "curiosidade",
+      "text": "Já viu como a chuva escurece as telhas por partes?"
+    },
+    {
+      "id": "Luma-19",
+      "category": "curiosidade",
+      "text": "Quando bate vento sul, minha cortina aponta para a praça."
+    },
+    {
+      "id": "Luma-20",
+      "category": "curiosidade",
+      "text": "A hortelã deixou perfume até na alça da cesta."
+    },
+    {
+      "id": "Luma-21",
+      "category": "curiosidade",
+      "text": "Sabia que dá para ouvir a fonte daqui quando fecham a oficina?"
+    },
+    {
+      "id": "Luma-22",
+      "category": "curiosidade",
+      "text": "A luz entra pelo buraquinho da persiana e passeia na parede."
+    },
+    {
+      "id": "Luma-23",
+      "category": "curiosidade",
+      "text": "Um pardal bebeu água da dobra de uma folha."
+    },
+    {
+      "id": "Luma-24",
+      "category": "curiosidade",
+      "text": "A casca da laranja sai inteira se eu cantar bem devagar."
+    },
+    {
+      "id": "Luma-25",
+      "category": "mem?ria",
+      "text": "Ontem ensinei Pipo a remendar um bolso. Hoje ele tem onde perder seus achados."
+    },
+    {
+      "id": "Luma-26",
+      "category": "mem?ria",
+      "text": "Minha avó marcava a medida do bolo por uma lasca na caneca."
+    },
+    {
+      "id": "Luma-27",
+      "category": "mem?ria",
+      "text": "A primeira carta que recebi aqui trazia só um desenho da casa."
+    },
+    {
+      "id": "Luma-28",
+      "category": "mem?ria",
+      "text": "Bento trouxe uma jarra vazia para devolver um convite. Acabou ficando para a sopa."
+    },
+    {
+      "id": "Luma-29",
+      "category": "mem?ria",
+      "text": "Costurei um botão verde no casaco. Era o preferido da minha irmã."
+    },
+    {
+      "id": "Luma-30",
+      "category": "mem?ria",
+      "text": "Aprendi o caminho da biblioteca seguindo o carrinho de livros."
+    },
+    {
+      "id": "Luma-31",
+      "category": "mem?ria",
+      "text": "Guardei a fita do primeiro buquê da Amora na gaveta dos panos."
+    },
+    {
+      "id": "Luma-32",
+      "category": "mem?ria",
+      "text": "Uma vez a vizinhança dividiu uma melancia na chuva. Nunca vi tanta gente debaixo de um toldo."
+    },
+    {
+      "id": "Luma-33",
+      "category": "contempla??o",
+      "text": "Tem dias em que a mesa posta já é a melhor parte da receita."
+    },
+    {
+      "id": "Luma-34",
+      "category": "contempla??o",
+      "text": "Quando duas pessoas lembram da mesma festa, dá para visitar duas festas."
+    },
+    {
+      "id": "Luma-35",
+      "category": "contempla??o",
+      "text": "Gosto de deixar um canto da janela livre para o inesperado."
+    },
+    {
+      "id": "Luma-36",
+      "category": "contempla??o",
+      "text": "Casa também muda de voz quando alguém começa a cantar nela."
+    },
+    {
+      "id": "Luma-37",
+      "category": "contempla??o",
+      "text": "Meu relógio da sala atrasa. Para as visitas ele sempre tem tempo."
+    },
+    {
+      "id": "Luma-38",
+      "category": "contempla??o",
+      "text": "Reconheço amigos pelo jeito de bater no portão."
+    },
+    {
+      "id": "Luma-39",
+      "category": "contempla??o",
+      "text": "Uma despedida curta às vezes rende uma carta comprida."
+    },
+    {
+      "id": "Luma-40",
+      "category": "contempla??o",
+      "text": "Acho bonito quando uma receita ganha a letra de outra pessoa."
+    }
+  ],
+  "Bento": [
+    {
+      "id": "Bento-01",
+      "category": "acolhimento",
+      "text": "Acabei de limpar a bica menor. Experimenta escutar daqui."
+    },
+    {
+      "id": "Bento-02",
+      "category": "acolhimento",
+      "text": "Reservei o banco seco para quem vem da trilha."
+    },
+    {
+      "id": "Bento-03",
+      "category": "acolhimento",
+      "text": "Enchi o bebedouro dos passarinhos antes de varrer a praça."
+    },
+    {
+      "id": "Bento-04",
+      "category": "acolhimento",
+      "text": "Se a barra da calça molhar, aquela pedra pega sol."
+    },
+    {
+      "id": "Bento-05",
+      "category": "acolhimento",
+      "text": "Trouxe dois copos. Água fresca combina com conversa."
+    },
+    {
+      "id": "Bento-06",
+      "category": "acolhimento",
+      "text": "Passa por este lado, que o outro ainda está úmido."
+    },
+    {
+      "id": "Bento-07",
+      "category": "acolhimento",
+      "text": "A mureta fica fresquinha mesmo depois do almoço."
+    },
+    {
+      "id": "Bento-08",
+      "category": "acolhimento",
+      "text": "Tem uma folha boiando. Vamos acompanhar a viagem?"
+    },
+    {
+      "id": "Bento-09",
+      "category": "humor",
+      "text": "Meu balde tem um furo tão pontual que virou relógio."
+    },
+    {
+      "id": "Bento-10",
+      "category": "humor",
+      "text": "A fonte espirrou nos meus óculos. Agora vejo a praça em aquarela."
+    },
+    {
+      "id": "Bento-11",
+      "category": "humor",
+      "text": "Fui pescar uma moeda com a peneira e pesquei meu reflexo."
+    },
+    {
+      "id": "Bento-12",
+      "category": "humor",
+      "text": "A vassoura só dança quando eu seguro o cabo."
+    },
+    {
+      "id": "Bento-13",
+      "category": "humor",
+      "text": "O pombo veio tomar banho e saiu com penteado de prefeito."
+    },
+    {
+      "id": "Bento-14",
+      "category": "humor",
+      "text": "Anotei “regar a fonte”. Alguém dormiu pouco ontem."
+    },
+    {
+      "id": "Bento-15",
+      "category": "humor",
+      "text": "Minha bota esquerda trabalha com água. A direita está de folga."
+    },
+    {
+      "id": "Bento-16",
+      "category": "humor",
+      "text": "Contei três gotas. A quarta veio com uma multidão."
+    },
+    {
+      "id": "Bento-17",
+      "category": "curiosidade",
+      "text": "Já reparou no avesso da água quando ela salta?"
+    },
+    {
+      "id": "Bento-18",
+      "category": "curiosidade",
+      "text": "Se eu encosto a mão no cano, sinto a música antes de ouvir."
+    },
+    {
+      "id": "Bento-19",
+      "category": "curiosidade",
+      "text": "Quando a praça fica cheia, a fonte parece falar mais baixo."
+    },
+    {
+      "id": "Bento-20",
+      "category": "curiosidade",
+      "text": "Um círculo de água atravessa outro sem amassar nenhum dos dois."
+    },
+    {
+      "id": "Bento-21",
+      "category": "curiosidade",
+      "text": "A pedra clara fica cor de mel quando molha."
+    },
+    {
+      "id": "Bento-22",
+      "category": "curiosidade",
+      "text": "A gota da ponta cai depois que todo mundo acha que acabou."
+    },
+    {
+      "id": "Bento-23",
+      "category": "curiosidade",
+      "text": "Dependendo do banco, a mesma bica muda de tom."
+    },
+    {
+      "id": "Bento-24",
+      "category": "curiosidade",
+      "text": "A poça reflete o campanário inteiro. Cabe mais nela do que parece."
+    },
+    {
+      "id": "Bento-25",
+      "category": "mem?ria",
+      "text": "Teo fez essa peneira de uma janela velha. Até hoje ela olha para a água."
+    },
+    {
+      "id": "Bento-26",
+      "category": "mem?ria",
+      "text": "Um dia faltou água. A praça inteira veio ouvir o silêncio."
+    },
+    {
+      "id": "Bento-27",
+      "category": "mem?ria",
+      "text": "A primeira moeda que encontrei tinha um furo e serviu de botão."
+    },
+    {
+      "id": "Bento-28",
+      "category": "mem?ria",
+      "text": "Amora me ensinou a tirar musgo sem arrancar as florzinhas."
+    },
+    {
+      "id": "Bento-29",
+      "category": "mem?ria",
+      "text": "Houve uma manhã em que todos os bancos tinham um gato. Fiquei em pé."
+    },
+    {
+      "id": "Bento-30",
+      "category": "mem?ria",
+      "text": "Achei um barquinho com “favor devolver ao capitão”. Pipo veio de chapéu."
+    },
+    {
+      "id": "Bento-31",
+      "category": "mem?ria",
+      "text": "Minha filha escolheu a pedra lisa que fica junto ao ralo."
+    },
+    {
+      "id": "Bento-32",
+      "category": "mem?ria",
+      "text": "Já trabalhei com sinos. Agora afino barulhos mais molhados."
+    },
+    {
+      "id": "Bento-33",
+      "category": "contempla??o",
+      "text": "É curioso cuidar de uma coisa que está sempre indo embora."
+    },
+    {
+      "id": "Bento-34",
+      "category": "contempla??o",
+      "text": "Quando varro a praça, descubro por onde o dia andou."
+    },
+    {
+      "id": "Bento-35",
+      "category": "contempla??o",
+      "text": "Gosto dessa parte da tarde em que até o jato parece descansar."
+    },
+    {
+      "id": "Bento-36",
+      "category": "contempla??o",
+      "text": "Água nova, fonte antiga. Qual das duas a gente vem visitar?"
+    },
+    {
+      "id": "Bento-37",
+      "category": "contempla??o",
+      "text": "Tem conversa que pede tempo de encher um balde."
+    },
+    {
+      "id": "Bento-38",
+      "category": "contempla??o",
+      "text": "Escutar de olhos fechados muda o tamanho da praça."
+    },
+    {
+      "id": "Bento-39",
+      "category": "contempla??o",
+      "text": "Uma pedra gasta guarda o serviço de muita água pequena."
+    },
+    {
+      "id": "Bento-40",
+      "category": "contempla??o",
+      "text": "De vez em quando deixo uma folha dar mais uma volta."
+    }
+  ],
+  "Cora": [
+    {
+      "id": "Cora-01",
+      "category": "acolhimento",
+      "text": "Guardei um lugar na sombra para quem quiser ler."
+    },
+    {
+      "id": "Cora-02",
+      "category": "acolhimento",
+      "text": "Pode abrir onde caiu a fita. Ali começa uma boa conversa."
+    },
+    {
+      "id": "Cora-03",
+      "category": "acolhimento",
+      "text": "Esta edição tem letras grandes e margem para desenhos."
+    },
+    {
+      "id": "Cora-04",
+      "category": "acolhimento",
+      "text": "Se preferir ouvir, eu leio um trecho."
+    },
+    {
+      "id": "Cora-05",
+      "category": "acolhimento",
+      "text": "Empresto meu marcador. Ele sempre encontra o caminho de volta."
+    },
+    {
+      "id": "Cora-06",
+      "category": "acolhimento",
+      "text": "Tem um banquinho só para apoiar o livro pesado."
+    },
+    {
+      "id": "Cora-07",
+      "category": "acolhimento",
+      "text": "Deixei a janela aberta para a história respirar."
+    },
+    {
+      "id": "Cora-08",
+      "category": "acolhimento",
+      "text": "Quer escolher a próxima leitura só pelo primeiro parágrafo?"
+    },
+    {
+      "id": "Cora-09",
+      "category": "humor",
+      "text": "O índice do meu caderno já está pedindo um índice."
+    },
+    {
+      "id": "Cora-10",
+      "category": "humor",
+      "text": "Um livro de receitas grudou na página do mel. Recomendo a prova."
+    },
+    {
+      "id": "Cora-11",
+      "category": "humor",
+      "text": "Li um verbete tão comprido que a palavra saiu para almoçar."
+    },
+    {
+      "id": "Cora-12",
+      "category": "humor",
+      "text": "Marquei a página com um biscoito. Foi uma pesquisa breve."
+    },
+    {
+      "id": "Cora-13",
+      "category": "humor",
+      "text": "A lombada promete mistério. A primeira surpresa foi um recibo."
+    },
+    {
+      "id": "Cora-14",
+      "category": "humor",
+      "text": "Encontrei uma vírgula tão bem colocada que parei para o chá."
+    },
+    {
+      "id": "Cora-15",
+      "category": "humor",
+      "text": "O manual de silêncio caiu no chão com um estrondo."
+    },
+    {
+      "id": "Cora-16",
+      "category": "humor",
+      "text": "Minha pilha de leituras encostou na prateleira. Praticamente se arrumou sozinha."
+    },
+    {
+      "id": "Cora-17",
+      "category": "curiosidade",
+      "text": "Por que a voz na cabeça muda quando a fala está entre aspas?"
+    },
+    {
+      "id": "Cora-18",
+      "category": "curiosidade",
+      "text": "Uma margem larga faz você ler mais devagar também?"
+    },
+    {
+      "id": "Cora-19",
+      "category": "curiosidade",
+      "text": "Já viu as fibras do papel contra a janela?"
+    },
+    {
+      "id": "Cora-20",
+      "category": "curiosidade",
+      "text": "Qual seria o título de uma tarde como esta?"
+    },
+    {
+      "id": "Cora-21",
+      "category": "curiosidade",
+      "text": "Quando o autor pula um inverno, onde ficam os dias frios?"
+    },
+    {
+      "id": "Cora-22",
+      "category": "curiosidade",
+      "text": "Tem duas letras quase iguais nessa lombada. Uma delas é uma sombra."
+    },
+    {
+      "id": "Cora-23",
+      "category": "curiosidade",
+      "text": "A dedicatória de um desconhecido também pode nos incluir?"
+    },
+    {
+      "id": "Cora-24",
+      "category": "curiosidade",
+      "text": "Será que a personagem se lembra do capítulo que a gente esqueceu?"
+    },
+    {
+      "id": "Cora-25",
+      "category": "mem?ria",
+      "text": "Achei uma folha de figueira prensada num atlas. Marcava o mar."
+    },
+    {
+      "id": "Cora-26",
+      "category": "mem?ria",
+      "text": "Meu primeiro cartão de leitor tinha uma estrela torta no nome."
+    },
+    {
+      "id": "Cora-27",
+      "category": "mem?ria",
+      "text": "Ontem li para Bento enquanto ele consertava a bica. Terminamos juntos."
+    },
+    {
+      "id": "Cora-28",
+      "category": "mem?ria",
+      "text": "Um viajante devolveu um livro com uma flor desenhada em cada margem."
+    },
+    {
+      "id": "Cora-29",
+      "category": "mem?ria",
+      "text": "Aprendi uma cantiga numa nota de rodapé. Ainda me lembro do refrão."
+    },
+    {
+      "id": "Cora-30",
+      "category": "mem?ria",
+      "text": "A estante da entrada foi feita da madeira de um antigo balcão."
+    },
+    {
+      "id": "Cora-31",
+      "category": "mem?ria",
+      "text": "Certa vez troquei duas capas. O romance viajou um dia inteiro como dicionário."
+    },
+    {
+      "id": "Cora-32",
+      "category": "mem?ria",
+      "text": "Guardo a ficha de um livro perdido. Ainda tem o nome de quem gostou dele."
+    },
+    {
+      "id": "Cora-33",
+      "category": "contempla??o",
+      "text": "Releio para descobrir de que eu tinha saudade."
+    },
+    {
+      "id": "Cora-34",
+      "category": "contempla??o",
+      "text": "Às vezes entendo uma personagem só depois de fechar o livro."
+    },
+    {
+      "id": "Cora-35",
+      "category": "contempla??o",
+      "text": "Uma pergunta na margem é uma conversa que pode durar anos."
+    },
+    {
+      "id": "Cora-36",
+      "category": "contempla??o",
+      "text": "Gosto dos finais que deixam uma janela aberta."
+    },
+    {
+      "id": "Cora-37",
+      "category": "contempla??o",
+      "text": "Duas pessoas podem dividir uma história e levar lembranças diferentes."
+    },
+    {
+      "id": "Cora-38",
+      "category": "contempla??o",
+      "text": "Toda biblioteca contém silêncios de tamanhos variados."
+    },
+    {
+      "id": "Cora-39",
+      "category": "contempla??o",
+      "text": "Quando esqueço um nome, ainda lembro o gesto que ele fazia."
+    },
+    {
+      "id": "Cora-40",
+      "category": "contempla??o",
+      "text": "Um livro devolvido guarda espaço para outra mão."
+    }
+  ],
+  "Pipo": [
+    {
+      "id": "Pipo-01",
+      "category": "acolhimento",
+      "text": "Quer escolher um nome para esta pedrinha listrada?"
+    },
+    {
+      "id": "Pipo-02",
+      "category": "acolhimento",
+      "text": "Pode pegar o primeiro giro do meu pião."
+    },
+    {
+      "id": "Pipo-03",
+      "category": "acolhimento",
+      "text": "Estou aceitando sócios para um piquenique de duas pessoas."
+    },
+    {
+      "id": "Pipo-04",
+      "category": "acolhimento",
+      "text": "Se achar uma tampa azul, ela combina com esta caixa."
+    },
+    {
+      "id": "Pipo-05",
+      "category": "acolhimento",
+      "text": "Tenho giz suficiente para desenhar duas pistas."
+    },
+    {
+      "id": "Pipo-06",
+      "category": "acolhimento",
+      "text": "A regra da brincadeira é inventar a próxima regra juntos."
+    },
+    {
+      "id": "Pipo-07",
+      "category": "acolhimento",
+      "text": "Separei o graveto com a curva mais bonita. É seu."
+    },
+    {
+      "id": "Pipo-08",
+      "category": "acolhimento",
+      "text": "Vamos ver quem encontra uma forma de peixe nas nuvens?"
+    },
+    {
+      "id": "Pipo-09",
+      "category": "humor",
+      "text": "Meu museu de buracos fechou. Perdi a parede."
+    },
+    {
+      "id": "Pipo-10",
+      "category": "humor",
+      "text": "Nomeei esta meia capitã. Ela já perdeu o par no mar."
+    },
+    {
+      "id": "Pipo-11",
+      "category": "humor",
+      "text": "Meu carrinho de uma roda faz curvas excelentes. Retas estamos negociando."
+    },
+    {
+      "id": "Pipo-12",
+      "category": "humor",
+      "text": "Fundamos o clube secreto. O segredo é onde pus a ata."
+    },
+    {
+      "id": "Pipo-13",
+      "category": "humor",
+      "text": "Minha lupa aumentou o tamanho da minha dúvida."
+    },
+    {
+      "id": "Pipo-14",
+      "category": "humor",
+      "text": "A caixa dizia “frágil”. Falei com ela bem baixinho."
+    },
+    {
+      "id": "Pipo-15",
+      "category": "humor",
+      "text": "Ensaiei um truque de sumir. Só o lanche aprendeu."
+    },
+    {
+      "id": "Pipo-16",
+      "category": "humor",
+      "text": "Este botão é de um casaco invisível. O casaco não quis vir."
+    },
+    {
+      "id": "Pipo-17",
+      "category": "curiosidade",
+      "text": "Uma bolinha desce mais rápido se estiver com saudade?"
+    },
+    {
+      "id": "Pipo-18",
+      "category": "curiosidade",
+      "text": "Se a gente desenhar um mapa do mapa, onde vai o nosso dedo?"
+    },
+    {
+      "id": "Pipo-19",
+      "category": "curiosidade",
+      "text": "Reparou que o pião fica quietinho quando gira mais depressa?"
+    },
+    {
+      "id": "Pipo-20",
+      "category": "curiosidade",
+      "text": "Quantas cores tem numa bolha antes de ela estourar?"
+    },
+    {
+      "id": "Pipo-21",
+      "category": "curiosidade",
+      "text": "O estalo do galho vem da ponta ou do meio?"
+    },
+    {
+      "id": "Pipo-22",
+      "category": "curiosidade",
+      "text": "Por que a pipa quer subir quando eu quero guardá-la?"
+    },
+    {
+      "id": "Pipo-23",
+      "category": "curiosidade",
+      "text": "Uma caixa vazia faz um som bem cheio, né?"
+    },
+    {
+      "id": "Pipo-24",
+      "category": "curiosidade",
+      "text": "Será que um eco entende cochicho?"
+    },
+    {
+      "id": "Pipo-25",
+      "category": "mem?ria",
+      "text": "Construí uma ponte para formigas. Elas preferiram a placa de inauguração."
+    },
+    {
+      "id": "Pipo-26",
+      "category": "mem?ria",
+      "text": "Luma remendou meu bolso. Achei três tesouros dentro do forro."
+    },
+    {
+      "id": "Pipo-27",
+      "category": "mem?ria",
+      "text": "Pintei uma seta na caixa do correio. A carta chegou toda importante."
+    },
+    {
+      "id": "Pipo-28",
+      "category": "mem?ria",
+      "text": "Cora me mostrou um desenho de dragão. Agora meu lagarto exige asas."
+    },
+    {
+      "id": "Pipo-29",
+      "category": "mem?ria",
+      "text": "Uma vez o vento carregou minha pipa até a oficina. Teo devolveu com um sino."
+    },
+    {
+      "id": "Pipo-30",
+      "category": "mem?ria",
+      "text": "Escondi o presente tão bem que passei a festa procurando."
+    },
+    {
+      "id": "Pipo-31",
+      "category": "mem?ria",
+      "text": "Meu primeiro pião era uma bolota. Ainda sou amigo da árvore."
+    },
+    {
+      "id": "Pipo-32",
+      "category": "mem?ria",
+      "text": "Ontem achamos uma colher na praça. A expedição voltou para a sobremesa."
+    },
+    {
+      "id": "Pipo-33",
+      "category": "contempla??o",
+      "text": "Gosto da parte da invenção em que ela pode virar qualquer coisa."
+    },
+    {
+      "id": "Pipo-34",
+      "category": "contempla??o",
+      "text": "Hoje meu tesouro preferido é um que dá para dividir."
+    },
+    {
+      "id": "Pipo-35",
+      "category": "contempla??o",
+      "text": "O melhor esconderijo também precisa de alguém que procure."
+    },
+    {
+      "id": "Pipo-36",
+      "category": "contempla??o",
+      "text": "Quando ensino uma brincadeira, ela volta um pouco diferente."
+    },
+    {
+      "id": "Pipo-37",
+      "category": "contempla??o",
+      "text": "Acho que ser pequeno ajuda a encontrar coisas perto do chão."
+    },
+    {
+      "id": "Pipo-38",
+      "category": "contempla??o",
+      "text": "Uma tampa sem pote ainda pode ser uma nave."
+    },
+    {
+      "id": "Pipo-39",
+      "category": "contempla??o",
+      "text": "A pista de giz some na chuva. Amanhã cabe uma pista nova."
+    },
+    {
+      "id": "Pipo-40",
+      "category": "contempla??o",
+      "text": "Nem toda coleção precisa de uma última peça."
+    }
+  ],
+  "Amora": [
+    {
+      "id": "Amora-01",
+      "category": "acolhimento",
+      "text": "Se quiser sentir a erva-doce, esfrega só a folhinha que caiu."
+    },
+    {
+      "id": "Amora-02",
+      "category": "acolhimento",
+      "text": "O banco entre os canteiros pega o melhor vento."
+    },
+    {
+      "id": "Amora-03",
+      "category": "acolhimento",
+      "text": "Fiz um caminho largo para ninguém pisar nos brotinhos."
+    },
+    {
+      "id": "Amora-04",
+      "category": "acolhimento",
+      "text": "Leva esta muda. Ela gosta de uma janela com sol de manhã."
+    },
+    {
+      "id": "Amora-05",
+      "category": "acolhimento",
+      "text": "Aqui dá para descansar sem precisar conversar."
+    },
+    {
+      "id": "Amora-06",
+      "category": "acolhimento",
+      "text": "Pus água rasa para as abelhas, com pedrinhas para elas pousarem."
+    },
+    {
+      "id": "Amora-07",
+      "category": "acolhimento",
+      "text": "Tem alecrim junto da cerca. Pode colher uma pontinha."
+    },
+    {
+      "id": "Amora-08",
+      "category": "acolhimento",
+      "text": "Aquela flor abriu hoje. Chegou bem na hora de ver."
+    },
+    {
+      "id": "Amora-09",
+      "category": "humor",
+      "text": "O espantalho fez amizade com os pardais. Agora cuida da recepção."
+    },
+    {
+      "id": "Amora-10",
+      "category": "humor",
+      "text": "Meu regador tem mais banho tomado do que eu."
+    },
+    {
+      "id": "Amora-11",
+      "category": "humor",
+      "text": "A abóbora passou da cerca. Já pode receber correspondência própria."
+    },
+    {
+      "id": "Amora-12",
+      "category": "humor",
+      "text": "Escrevi “salsa” na placa. O matinho não soube ler."
+    },
+    {
+      "id": "Amora-13",
+      "category": "humor",
+      "text": "Conversei com a couve. Ela respondeu em folhas grandes."
+    },
+    {
+      "id": "Amora-14",
+      "category": "humor",
+      "text": "Meu chapéu pegou uma semente. Agora precisa de vaso?"
+    },
+    {
+      "id": "Amora-15",
+      "category": "humor",
+      "text": "O caracol fez vistoria na horta inteira. Demorou a manhã."
+    },
+    {
+      "id": "Amora-16",
+      "category": "humor",
+      "text": "As trepadeiras acharam minha escada muito convidativa."
+    },
+    {
+      "id": "Amora-17",
+      "category": "curiosidade",
+      "text": "Viu que as folhas novas são quase transparentes?"
+    },
+    {
+      "id": "Amora-18",
+      "category": "curiosidade",
+      "text": "Duas flores do mesmo pé se viraram para lados diferentes."
+    },
+    {
+      "id": "Amora-19",
+      "category": "curiosidade",
+      "text": "Será que a raiz percebe a chuva antes da folha?"
+    },
+    {
+      "id": "Amora-20",
+      "category": "curiosidade",
+      "text": "Olha a sombra rendada que a samambaia faz."
+    },
+    {
+      "id": "Amora-21",
+      "category": "curiosidade",
+      "text": "As pétalas da borda abriram antes das do centro."
+    },
+    {
+      "id": "Amora-22",
+      "category": "curiosidade",
+      "text": "Cada semente dessa vagem faz um som se você balançar."
+    },
+    {
+      "id": "Amora-23",
+      "category": "curiosidade",
+      "text": "O cheiro da terra muda antes de aparecer a primeira gota."
+    },
+    {
+      "id": "Amora-24",
+      "category": "curiosidade",
+      "text": "A flor branca fica mais fácil de ver no fim do dia."
+    },
+    {
+      "id": "Amora-25",
+      "category": "mem?ria",
+      "text": "Essa roseira nasceu de um galhinho que veio numa garrafa."
+    },
+    {
+      "id": "Amora-26",
+      "category": "mem?ria",
+      "text": "Bento fez uma borda de pedras para a chuva não levar a terra."
+    },
+    {
+      "id": "Amora-27",
+      "category": "mem?ria",
+      "text": "Quando cheguei, o jardim cabia em três latas na janela."
+    },
+    {
+      "id": "Amora-28",
+      "category": "mem?ria",
+      "text": "Pipo plantou um feijão no meu bolso de avental. Transferimos para um vaso."
+    },
+    {
+      "id": "Amora-29",
+      "category": "mem?ria",
+      "text": "Celeste veio ver flores à noite e descobriu uma que eu nunca tinha visto aberta."
+    },
+    {
+      "id": "Amora-30",
+      "category": "mem?ria",
+      "text": "Perdi a etiqueta da muda. O primeiro morango resolveu o mistério."
+    },
+    {
+      "id": "Amora-31",
+      "category": "mem?ria",
+      "text": "Uma borboleta descansou no meu pulso até eu terminar de regar."
+    },
+    {
+      "id": "Amora-32",
+      "category": "mem?ria",
+      "text": "Minha tia guardava sementes em envelopes de cartas. A horta vinha com endereço."
+    },
+    {
+      "id": "Amora-33",
+      "category": "contempla??o",
+      "text": "Aprendi a gostar de galho torto quando vi onde os pássaros pousam."
+    },
+    {
+      "id": "Amora-34",
+      "category": "contempla??o",
+      "text": "Tem planta que faz seu trabalho todo debaixo da terra por um tempo."
+    },
+    {
+      "id": "Amora-35",
+      "category": "contempla??o",
+      "text": "Replantar também dá saudade do vaso antigo."
+    },
+    {
+      "id": "Amora-36",
+      "category": "contempla??o",
+      "text": "A sombra de uma árvore é um presente que demora."
+    },
+    {
+      "id": "Amora-37",
+      "category": "contempla??o",
+      "text": "Uma flor dura pouco. A conversa que ela começa pode ficar."
+    },
+    {
+      "id": "Amora-38",
+      "category": "contempla??o",
+      "text": "Deixo um pedaço do jardim decidir por conta própria."
+    },
+    {
+      "id": "Amora-39",
+      "category": "contempla??o",
+      "text": "Quem passa devagar costuma descobrir a segunda joaninha."
+    },
+    {
+      "id": "Amora-40",
+      "category": "contempla??o",
+      "text": "Toda estação me ensina um jeito diferente de cuidar."
+    }
+  ],
+  "Teo": [
+    {
+      "id": "Teo-01",
+      "category": "acolhimento",
+      "text": "Tem óculos de proteção sobressalentes no gancho."
+    },
+    {
+      "id": "Teo-02",
+      "category": "acolhimento",
+      "text": "Chega perto para ouvir a engrenagem pequena trabalhando."
+    },
+    {
+      "id": "Teo-03",
+      "category": "acolhimento",
+      "text": "Esta manivela ficou boa para mão pequena. Experimenta."
+    },
+    {
+      "id": "Teo-04",
+      "category": "acolhimento",
+      "text": "Deixei o banco baixo para quem quiser observar de perto."
+    },
+    {
+      "id": "Teo-05",
+      "category": "acolhimento",
+      "text": "Posso apertar esse fecho da sua mochila?"
+    },
+    {
+      "id": "Teo-06",
+      "category": "acolhimento",
+      "text": "Quer testar o apito antes de eu prender na chaleira?"
+    },
+    {
+      "id": "Teo-07",
+      "category": "acolhimento",
+      "text": "Separei as peças que dão para desmontar sem ferramenta."
+    },
+    {
+      "id": "Teo-08",
+      "category": "acolhimento",
+      "text": "Se trouxer uma ideia, a bancada tem lugar."
+    },
+    {
+      "id": "Teo-09",
+      "category": "humor",
+      "text": "Minha máquina de dobrar panos dobrou o manual primeiro."
+    },
+    {
+      "id": "Teo-10",
+      "category": "humor",
+      "text": "O parafuso que sobrou está se considerando promoção."
+    },
+    {
+      "id": "Teo-11",
+      "category": "humor",
+      "text": "O medidor de barulho fica muito satisfeito consigo mesmo."
+    },
+    {
+      "id": "Teo-12",
+      "category": "humor",
+      "text": "Fiz um alarme para o chá. Agora a oficina inteira faz pausa."
+    },
+    {
+      "id": "Teo-13",
+      "category": "humor",
+      "text": "Minha gaveta de emergências emperrou. Que ótima ocasião para testá-la."
+    },
+    {
+      "id": "Teo-14",
+      "category": "humor",
+      "text": "O ventilador espalhou os projetos. Podemos dizer que divulgou meu trabalho."
+    },
+    {
+      "id": "Teo-15",
+      "category": "humor",
+      "text": "Projetei um banco portátil. Ainda estou inventando como levantá-lo."
+    },
+    {
+      "id": "Teo-16",
+      "category": "humor",
+      "text": "O botão vermelho serve para lembrar o que o azul faz."
+    },
+    {
+      "id": "Teo-17",
+      "category": "curiosidade",
+      "text": "O som muda se eu encosto a mola na madeira. Ouve só."
+    },
+    {
+      "id": "Teo-18",
+      "category": "curiosidade",
+      "text": "Por que uma roda pesada continua girando depois que solto?"
+    },
+    {
+      "id": "Teo-19",
+      "category": "curiosidade",
+      "text": "Será que dá para medir vento contando voltas de uma fita?"
+    },
+    {
+      "id": "Teo-20",
+      "category": "curiosidade",
+      "text": "Um fole tem pulmão emprestado de quem aperta."
+    },
+    {
+      "id": "Teo-21",
+      "category": "curiosidade",
+      "text": "O encaixe precisa de uma folga tão fina quanto um fio."
+    },
+    {
+      "id": "Teo-22",
+      "category": "curiosidade",
+      "text": "Qual peça desta máquina você tiraria para descobrir o que ela faz?"
+    },
+    {
+      "id": "Teo-23",
+      "category": "curiosidade",
+      "text": "A luz entra por esse furo e desenha a janela ao contrário."
+    },
+    {
+      "id": "Teo-24",
+      "category": "curiosidade",
+      "text": "Se inverter as duas rodas, a pequena trabalha o dobro."
+    },
+    {
+      "id": "Teo-25",
+      "category": "mem?ria",
+      "text": "Meu primeiro martelo era uma pedra com uma fita vermelha."
+    },
+    {
+      "id": "Teo-26",
+      "category": "mem?ria",
+      "text": "Consertei a roda de um carrinho de livros. Cora pagou em histórias."
+    },
+    {
+      "id": "Teo-27",
+      "category": "mem?ria",
+      "text": "A charneira da caixa veio de uma porta que já não existe."
+    },
+    {
+      "id": "Teo-28",
+      "category": "mem?ria",
+      "text": "Tentei copiar um grilo com duas molas. Inventei uma campainha."
+    },
+    {
+      "id": "Teo-29",
+      "category": "mem?ria",
+      "text": "Bento me trouxe uma peneira amassada. Virou luminária de estrelas."
+    },
+    {
+      "id": "Teo-30",
+      "category": "mem?ria",
+      "text": "Desmontei um relógio quando era pequeno. Ainda guardo o minuto que sobrou."
+    },
+    {
+      "id": "Teo-31",
+      "category": "mem?ria",
+      "text": "Esta bancada tem uma marca de caneca de cada inverno."
+    },
+    {
+      "id": "Teo-32",
+      "category": "mem?ria",
+      "text": "Amora pediu chuva miúda. Furei a tampa de um pote e fiz um regador."
+    },
+    {
+      "id": "Teo-33",
+      "category": "contempla??o",
+      "text": "Uma boa ferramenta lembra a mão de quem vai usá-la."
+    },
+    {
+      "id": "Teo-34",
+      "category": "contempla??o",
+      "text": "Quando uma peça cai, descubro por onde passa o chão."
+    },
+    {
+      "id": "Teo-35",
+      "category": "contempla??o",
+      "text": "Um projeto pode dar errado e ainda explicar uma coisa certa."
+    },
+    {
+      "id": "Teo-36",
+      "category": "contempla??o",
+      "text": "O som mais bonito da oficina é aquele clique que faltava."
+    },
+    {
+      "id": "Teo-37",
+      "category": "contempla??o",
+      "text": "Tenho carinho pelo risco de lápis antes do primeiro corte."
+    },
+    {
+      "id": "Teo-38",
+      "category": "contempla??o",
+      "text": "Dá gosto consertar uma coisa que alguém escolheu guardar."
+    },
+    {
+      "id": "Teo-39",
+      "category": "contempla??o",
+      "text": "Às vezes o melhor ajuste é parar de apertar."
+    },
+    {
+      "id": "Teo-40",
+      "category": "contempla??o",
+      "text": "Toda invenção começa com alguém dizendo “e se”."
+    }
+  ],
+  "Celeste": [
+    {
+      "id": "Celeste-01",
+      "category": "acolhimento",
+      "text": "Se apoiar o cotovelo aqui, o céu para de tremer na lente."
+    },
+    {
+      "id": "Celeste-02",
+      "category": "acolhimento",
+      "text": "Deixei um xale junto à janela. A madrugada esfria."
+    },
+    {
+      "id": "Celeste-03",
+      "category": "acolhimento",
+      "text": "Quer escolher a primeira estrela da nossa contagem?"
+    },
+    {
+      "id": "Celeste-04",
+      "category": "acolhimento",
+      "text": "Ajustei a altura da luneta. Agora dá para olhar sentado."
+    },
+    {
+      "id": "Celeste-05",
+      "category": "acolhimento",
+      "text": "Tem uma carta do céu sem nomes, para você desenhar os seus."
+    },
+    {
+      "id": "Celeste-06",
+      "category": "acolhimento",
+      "text": "Chega um pouco para o lado. Daí a chaminé não esconde a lua."
+    },
+    {
+      "id": "Celeste-07",
+      "category": "acolhimento",
+      "text": "Se cansar de olhar para cima, a poça também mostra o céu."
+    },
+    {
+      "id": "Celeste-08",
+      "category": "acolhimento",
+      "text": "Podemos esperar a nuvem passar tomando chá."
+    },
+    {
+      "id": "Celeste-09",
+      "category": "humor",
+      "text": "A lua entrou no meu desenho antes de eu terminar a moldura."
+    },
+    {
+      "id": "Celeste-10",
+      "category": "humor",
+      "text": "Meu mapa celeste caiu de cabeça para baixo. O céu não reclamou."
+    },
+    {
+      "id": "Celeste-11",
+      "category": "humor",
+      "text": "Acordei para ver o amanhecer e fui recebida pelo café da tarde."
+    },
+    {
+      "id": "Celeste-12",
+      "category": "humor",
+      "text": "Apontei a luneta para uma estrela em movimento. Era a janela do Teo."
+    },
+    {
+      "id": "Celeste-13",
+      "category": "humor",
+      "text": "Desenhei um carneiro nas estrelas e acabei dormindo na terceira perna."
+    },
+    {
+      "id": "Celeste-14",
+      "category": "humor",
+      "text": "Meu gato descobriu uma constelação em forma de almofada."
+    },
+    {
+      "id": "Celeste-15",
+      "category": "humor",
+      "text": "A estrela cadente passou antes que eu escolhesse a caligrafia do pedido."
+    },
+    {
+      "id": "Celeste-16",
+      "category": "humor",
+      "text": "Minha agenda noturna vive trocando “hoje” por “amanhã”."
+    },
+    {
+      "id": "Celeste-17",
+      "category": "curiosidade",
+      "text": "A parte escura da lua às vezes também aparece. Consegue ver?"
+    },
+    {
+      "id": "Celeste-18",
+      "category": "curiosidade",
+      "text": "Se duas estrelas parecem vizinhas, será que se conhecem?"
+    },
+    {
+      "id": "Celeste-19",
+      "category": "curiosidade",
+      "text": "Uma janela acesa poderia ser estrela para alguém bem longe?"
+    },
+    {
+      "id": "Celeste-20",
+      "category": "curiosidade",
+      "text": "A primeira luz que aparece nem sempre é a que fica até mais tarde."
+    },
+    {
+      "id": "Celeste-21",
+      "category": "curiosidade",
+      "text": "Qual seria a forma desta constelação vista do outro lado?"
+    },
+    {
+      "id": "Celeste-22",
+      "category": "curiosidade",
+      "text": "A borda da lua parece mais nítida quando paro de prender a respiração."
+    },
+    {
+      "id": "Celeste-23",
+      "category": "curiosidade",
+      "text": "Já viu a sombra do telescópio dar a volta na cúpula?"
+    },
+    {
+      "id": "Celeste-24",
+      "category": "curiosidade",
+      "text": "No reflexo do lago, quem parece se mover é o céu."
+    },
+    {
+      "id": "Celeste-25",
+      "category": "mem?ria",
+      "text": "Minha avó chamava aquelas três estrelas de linha e agulha."
+    },
+    {
+      "id": "Celeste-26",
+      "category": "mem?ria",
+      "text": "Um dia a vila apagou as lamparinas. Descobrimos um rio de estrelas."
+    },
+    {
+      "id": "Celeste-27",
+      "category": "mem?ria",
+      "text": "Guardei o desenho do meu primeiro eclipse num envelope redondo."
+    },
+    {
+      "id": "Celeste-28",
+      "category": "mem?ria",
+      "text": "Pipo procurou o rabo de um cometa atrás da oficina. Voltou com uma pena."
+    },
+    {
+      "id": "Celeste-29",
+      "category": "mem?ria",
+      "text": "Cora achou um mapa antigo que ainda acerta o lugar da lua que eu vi pequena."
+    },
+    {
+      "id": "Celeste-30",
+      "category": "mem?ria",
+      "text": "No inverno passado observei o céu por um buraco no toldo."
+    },
+    {
+      "id": "Celeste-31",
+      "category": "mem?ria",
+      "text": "Uma noite nublada rendeu meu desenho mais bonito de telhados."
+    },
+    {
+      "id": "Celeste-32",
+      "category": "mem?ria",
+      "text": "Quando a cúpula abriu pela primeira vez, entrou uma mariposa antes da luz."
+    },
+    {
+      "id": "Celeste-33",
+      "category": "contempla??o",
+      "text": "Olhar para longe me ajuda a lembrar do chão debaixo dos pés."
+    },
+    {
+      "id": "Celeste-34",
+      "category": "contempla??o",
+      "text": "O céu cabe na lente e ainda sobra céu por toda parte."
+    },
+    {
+      "id": "Celeste-35",
+      "category": "contempla??o",
+      "text": "Há estrelas que eu reconheço antes de lembrar o nome."
+    },
+    {
+      "id": "Celeste-36",
+      "category": "contempla??o",
+      "text": "A noite tem cor mesmo quando o lápis parece preto."
+    },
+    {
+      "id": "Celeste-37",
+      "category": "contempla??o",
+      "text": "Gosto de pensar no tempo que uma luz leva para virar encontro."
+    },
+    {
+      "id": "Celeste-38",
+      "category": "contempla??o",
+      "text": "Hoje deixei uma constelação sem nome. Ela ficou bonita assim."
+    },
+    {
+      "id": "Celeste-39",
+      "category": "contempla??o",
+      "text": "Às vezes uma pergunta acompanha a gente por muitas luas."
+    },
+    {
+      "id": "Celeste-40",
+      "category": "contempla??o",
+      "text": "O amanhecer guarda as estrelas onde a vista não alcança."
+    }
+  ]
+}

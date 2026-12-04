@@ -1,0 +1,28 @@
+{
+  "name": "lumear",
+  "version": "1.0.0",
+  "description": "Lumear — demo independente do primeiro capítulo, RPG educacional",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node scripts/prepare-lessons.mjs && vite --port 5175 --strictPort",
+    "build": "node scripts/check-audio-assets.mjs && node scripts/prepare-lessons.mjs && tsc --noEmit && vite build && node scripts/standalone.mjs",
+    "preview": "vite preview --port 4175 --strictPort",
+    "test": "node scripts/check-audio-assets.mjs && node scripts/check-music-director.cjs",
+    "test:music": "node scripts/check-audio-assets.mjs && node scripts/check-music-director.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@playwright/test": "^1.65.1",
+    "pdfjs-dist": "^6.5.438",
+    "phaser": "^3.90.0",
+    "three": "0.160.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  },
+  "devDependencies": {
+    "typescript-legacy": "npm:typescript@^5.9.3"
+  }
+}

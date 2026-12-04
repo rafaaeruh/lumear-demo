@@ -1,0 +1,32 @@
+﻿# Dependencias
+node_modules/
+
+# Compilacao
+dist/
+/Jogar.html
+
+# Netlify
+.netlify/
+
+# Credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Arquivos temporarios
+*.log
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
+
+# Resultados de testes
+test-results/
+playwright-report/
+coverage/
+
+# Compactados na raiz
+/*.rar
+/*.zip

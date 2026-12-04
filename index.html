@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Lumear — Demo · Capítulo I</title>
+    <meta name="description" content="Um RPG educacional de exploração, aprendizado e memória. Experimente o primeiro capítulo do Lumear.">
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main id="stage"><div id="door-fade" aria-hidden="true"></div>
+      <div id="game"></div>
+      <div id="title" aria-label="Menu principal do Lumear">
+        <img id="title-logo" alt="Lumear" draggable="false">
+        <img id="title-explorer" alt="Personagem com um livro aberto e uma lanterna" draggable="false">
+        <span class="title-signature">Edy.</span><span class="demo-mark">DEMO<br>CAPÍTULO I</span>
+        <button id="music-start" type="button" hidden aria-label="Ativar música do menu" title="Ativar música do menu">♪ <span>Ativar música</span></button>
+        <nav id="choices" aria-label="Menu principal"></nav>
+      </div>
+      <button id="menu" type="button" hidden aria-label="Abrir Início" title="Abrir Início"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14 M5 12h14 M5 17h14"/></svg></button>
+      <button id="fullscreen-short" type="button" aria-label="Entrar em tela cheia" title="Entrar em tela cheia" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5 M15 4h5v5 M20 15v5h-5 M9 20H4v-5"/></svg></button>
+      <div id="fullscreen-notice" role="status" hidden></div>
+      <div id="mission-notice" role="status" aria-atomic="true"></div>
+      <div id="mission-hud" hidden><button type="button" id="objective" aria-label="Miss&#227;o" aria-expanded="false" aria-controls="mission-details"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg></button><div id="mission-details" hidden><button type="button" id="mission-journal" aria-haspopup="dialog" title="Abrir di&#225;rio"><span id="mission-summary"></span><small id="mission-region" hidden></small></button> <button id="study-short">Material</button></div></div><div id="region"></div>
+      <div id="overlay" hidden></div>
+      <div id="touch" hidden>
+        <div id="mobile-controls">
+          <div id="joystick" aria-label="Joystick virtual" role="application">
+            <div class="joy-ring"></div>
+            <div class="joy-face">
+              <div id="joystick-thumb"></div>
+            </div>
+          </div>
+          <div id="mobile-hint">Mover</div>
+        </div>
+        <div class="touch-actions">
+          <button class="action-pill" data-key="e">Interagir</button>
+        </div>
+      </div>
+    </main>
+    <dialog id="experimental-welcome" aria-labelledby="welcome-title" aria-describedby="welcome-description">
+      <div class="welcome-mark" aria-hidden="true">✧</div>
+      <p class="welcome-kicker">LUMEAR · DEMO PÚBLICA · CAPÍTULO I</p>
+      <h1 id="welcome-title">Há muito a descobrir no que ainda não sabemos.</h1>
+      <p id="welcome-description">Lumear nasceu de uma pergunta: e se aprender pudesse ser uma aventura, em vez de uma obrigação? Esta demo apresenta sete aulas de informática, um mundo para explorar e uma história de amizade e descobertas. Um primeiro projeto de jogo em desenvolvimento independente.</p>
+      <button id="welcome-enter" type="button" autofocus>Dar o primeiro passo <span aria-hidden="true">→</span></button>
+      <p class="welcome-foot">Projeto independente · por rafaaeruh · Você não precisa saber tudo para começar.</p>
+    </dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

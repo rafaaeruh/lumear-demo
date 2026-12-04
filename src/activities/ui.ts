@@ -1,0 +1,46 @@
+import {lumearQuizReflection,lumearRecordQuizReason} from '../missions/adaptive';
+import {active,review,state} from '../missions/repo';
+import {materialButtons} from '../blueprint/runtime';
+import {button,node,sheet} from '../missions/ui';
+import type {Activity,Item,Pack} from './model';
+import {stationAvailable,isSandbox,selectedPack,getProgress,update,attempt,hint,available} from './store';
+import '../station-practice.css';
+import './style.css';
+function label(item:Item){const el=node('span',item.text);if(item.image){const image=node('img');image.src=item.image;image.alt=item.text;image.className='activity-image';el.prepend(image)}return el}
+export function openStation(station:string,after:()=>void){
+ if(!stationAvailable(station)){after();return}
+ const sandbox=isSandbox(),version=active()?.id;const context=()=>{if(sandbox!==isSandbox()||(!sandbox&&active()?.id!==version)){d.close();throw Error('A aula ativa mudou.')} };const d=sheet(station.startsWith('npc:')?station.slice(4):'Estação de descobertas',()=>{after();if(sandbox||!version||!state)return;if(review?.version.id===version&&review.progress.award)window.dispatchEvent(new Event('lumear-review-completion'));else if(!review&&state.pending===version)window.dispatchEvent(new Event('lumear-completion'))},'station-practice activity-engine');const changed=()=>{if(!sandbox&&active()?.id!==version&&d.root.open)d.close()};window.addEventListener('lumear-context-changed',changed);d.root.addEventListener('close',()=>window.removeEventListener('lumear-context-changed',changed),{once:true});d.root.querySelector('.book-head button')!.textContent='Fechar e continuar depois';
+ function menu(){d.body.replaceChildren();d.heading.textContent=station.startsWith('npc:')?station.slice(4):'Estação de descobertas';const pack=selectedPack();d.body.append(node('p',pack?pack.title:'Nenhuma atividade vinculada à aula atual.','station-eyebrow'));
+ for(const a of pack?.activities.filter(a=>a.station===station)??[]){const p=getProgress(a),b=button(`${p.completed?'Concluída · ':''}${a.title}`,()=>render(a,pack!));b.disabled=!available(a,pack!);if(b.disabled)b.title='Conclua os pré-requisitos desta aula.';d.body.append(b)}
+
+ }
+ function render(a:Activity,pack:Pack,focus=false){
+ const p=getProgress(a);d.heading.textContent=a.title;d.body.replaceChildren();const heading=node('h3',a.instructions);heading.tabIndex=-1;
+ d.body.append(node('p',pack.experimental?'EXPERIMENTAL · PROGRESSO SEPARADO':'AULA OFICIAL · SEM PRESSA','station-eyebrow'),node('p',a.context,'station-note'),heading);
+ if(a.example){const exp=node('details');exp.append(node('summary','Ver exemplo'),node('p',a.example));d.body.append(exp)}const area=node('div','','activity-area'),feedback=node('p','','station-feedback');feedback.setAttribute('role','status');d.body.append(area,feedback);materialButtons(d.body);
+ const save=(value:Record<string,unknown>)=>{context();return update(a,p=>Object.assign(p.partial,value))};
+ const explain=(ok:boolean)=>{const now=getProgress(a),errors=now.attempts.filter(t=>!t.correct).length;feedback.textContent=ok?a.feedback.correct:a.feedback.incorrect+(errors>=2?' '+(a.hints[Math.min(errors-2,a.hints.length-1)]??''):'')+(errors>=3?' Exemplo: '+a.example:'');feedback.classList.toggle('success',ok)};
+ const check=async(answer:unknown,item?:string)=>{context();const result=await attempt(a,answer,item),last=result.attempts.at(-1)!,ok=last.correct;render(a,pack);explain(ok);const status=d.body.querySelector<HTMLElement>('[role=status]');if(status){status.textContent=feedback.textContent;status.classList.toggle('success',ok)}};
+ if(p.completed){area.append(node('div','','station-illustration discovery'),node('h3','Descoberta concluída'),node('p',a.feedback.correct),node('p',`${p.attempts.length} tentativa(s) · ${p.hints} pista(s) solicitada(s).`));if(!sandbox&&!review)lumearQuizReflection(area,()=>[{id:a.id,title:a.title,attempts:getProgress(a).attempts}],async(_id,reason)=>{context();await update(a,p=>{lumearRecordQuizReason(p.attempts,reason)})});const next=pack.activities.find(x=>x.station===a.station&&x.id!==a.id&&!getProgress(x).completed&&available(x,pack));if(next)area.append(button('Próxima descoberta',()=>render(next,pack,true)));area.append(button('Voltar às atividades',menu));return}
+ const options=(items:Item[],fn:(id:string)=>void)=>{const list=node('div','','station-choices');for(const item of items){const b=button('',()=>fn(item.id));b.append(label(item));list.append(b)}return list};
+ if(a.type==='choice'||a.type==='investigation'){
+ if(a.type==='choice'&&a.content.image){const img=node('img');img.src=a.content.image;img.alt='Ilustração da atividade';img.className='activity-image';area.append(img)}
+ if(a.type==='investigation'){const examined=p.partial.examined??[];const clues=node('div','','investigation-scene');for(const clue of a.content.clues){const b=button(`${examined.includes(clue.id)?'Examinado · ':''}${clue.text}`,async()=>{await save({examined:[...new Set([...examined,clue.id])]});render(a,pack);const status=d.body.querySelector('[role=status]');if(status)status.textContent=clue.detail});clues.append(b)}area.append(clues,node('p','Examine as pistas relevantes antes de propor uma solução.'))}
+ area.append(options(a.content.options,id=>check(id)));
+ }else if(a.type==='classification'||a.type==='matching'){
+ let selected=p.partial.selected as string|undefined;const tray=node('div','','activity-objects');for(const item of a.content.items){const b=button('',async()=>{await save({selected:item.id});render(a,pack)});b.append(label(item));b.disabled=p.solved.includes(item.id);b.setAttribute('aria-pressed',String(selected===item.id));b.draggable=!b.disabled;b.ondragstart=e=>e.dataTransfer?.setData('text/plain',item.id);tray.append(b)}area.append(tray);
+ const targets=node('div','','activity-targets');for(const target of a.content.targets){const b=button('',()=>{if(selected)check(target.id,selected);else feedback.textContent='Selecione um objeto primeiro.'});b.setAttribute('aria-label',target.text);b.append(label(target));for(const id of p.solved.filter(id=>a.expected[id]===target.id))b.append(node('small','✓ '+a.content.items.find(i=>i.id===id)!.text));b.ondragover=e=>e.preventDefault();b.ondrop=e=>{e.preventDefault();const id=e.dataTransfer?.getData('text/plain');if(id&&a.content.items.some(i=>i.id===id)&&!p.solved.includes(id))check(target.id,id)};targets.append(b)}area.append(targets,node('p',`${p.solved.length} de ${a.content.items.length} relações descobertas`,'station-note'));
+ }else if(a.type==='ordering'){
+ const order:string[]=p.partial.order??a.content.items.map(i=>i.id),list=node('ol','','activity-order');order.forEach((id,i)=>{const row=node('li');row.append(label(a.content.items.find(x=>x.id===id)!));for(const [delta,text] of [[-1,'Subir'],[1,'Descer']] as const){const b=button(text,async()=>{const next=[...order];[next[i],next[i+delta]]=[next[i+delta],next[i]];await save({order:next});render(a,pack)});b.setAttribute('aria-label',text+' '+a.content.items.find(x=>x.id===id)!.text);b.disabled=i+delta<0||i+delta>=order.length;row.append(b)}if(p.attempts.length)row.append(node('small',a.expected[i]===id?'✓ Posição correta':'Reveja este passo'));list.append(row)});area.append(list,button('Conferir sequência',()=>check(order)));
+ }else if(a.type==='simulation'){
+ const desktop=node('div','','simulation-desktop'),folders:string[]=p.partial.folders??[],locations=p.partial.locations??{};desktop.append(node('p','LUMEAR OS · Arquivos','station-eyebrow'));
+ const input=node('input');input.placeholder='Nome da nova pasta';input.setAttribute('aria-label','Nome da nova pasta');desktop.append(input,button('Nova pasta',async()=>{const name=input.value.trim();if(!name||folders.includes(name)){feedback.textContent='Digite um nome novo para a pasta.';return}await save({folders:[...folders,name]});render(a,pack)}));
+ desktop.append(options(a.content.files,async id=>{await save({selected:id});render(a,pack)}));for(const file of a.content.files)desktop.append(node('p',`${p.partial.selected===file.id?'Selecionado · ':''}${file.text}: ${locations[file.id]??'Área de trabalho'}`));
+ const dest=node('select');dest.setAttribute('aria-label','Pasta de destino');for(const folder of folders)dest.append(new Option(folder,folder));desktop.append(dest,button('Mover arquivo selecionado',async()=>{if(!p.partial.selected||!dest.value){feedback.textContent='Selecione um arquivo e uma pasta.';return}await save({locations:{...locations,[p.partial.selected]:dest.value}});render(a,pack)}));
+ desktop.append(node('h4','Aplicativos'),options(a.content.apps,async id=>{await save({app:id});render(a,pack)}));if(p.partial.app){const app=a.content.apps.find(x=>x.id===p.partial.app);desktop.append(node('p','Aplicativo aberto: '+app?.text));const text=node('textarea');text.setAttribute('aria-label','Documento de prática');text.value=p.partial.document??'';text.oninput=()=>save({document:text.value});desktop.append(text)}
+ area.append(desktop,button('Conferir tarefa',()=>check('desktop')));
+ }
+ d.body.append(button('Preciso de uma pista',async()=>{context();const current=await hint(a);feedback.textContent=current.hints<=a.hints.length?a.hints[current.hints-1]:a.example}),button('Voltar às atividades',menu));if(focus)heading.focus();
+ }
+ menu();
+}

@@ -1,0 +1,1416 @@
+{
+  "Lum": [
+    {
+      "id": "Lum-01",
+      "category": "acolhimento",
+      "text": "Posso iluminar a trilha um pedaço."
+    },
+    {
+      "id": "Lum-02",
+      "category": "acolhimento",
+      "text": "Chega aqui. A lanterna deixa uma roda quentinha na pedra."
+    },
+    {
+      "id": "Lum-03",
+      "category": "acolhimento",
+      "text": "Se você olhar para trás, ainda dá para ver a claridade da vila."
+    },
+    {
+      "id": "Lum-04",
+      "category": "acolhimento",
+      "text": "Deixei um clarão pequeno junto à bifurcação."
+    },
+    {
+      "id": "Lum-05",
+      "category": "acolhimento",
+      "text": "Fica mais um instante. A neblina está levantando."
+    },
+    {
+      "id": "Lum-06",
+      "category": "acolhimento",
+      "text": "A Tela Mágica reflete seu rosto quando descansa."
+    },
+    {
+      "id": "Lum-07",
+      "category": "acolhimento",
+      "text": "Se der a volta pela esquerda, vai encontrar sombra fresca."
+    },
+    {
+      "id": "Lum-08",
+      "category": "acolhimento",
+      "text": "Quer esperar comigo o primeiro vagalume?"
+    },
+    {
+      "id": "Lum-09",
+      "category": "humor",
+      "text": "Fui brincar de esconde-esconde. Preciso de um chapéu bem grosso."
+    },
+    {
+      "id": "Lum-10",
+      "category": "humor",
+      "text": "Minha sombra pediu uma tarde de folga."
+    },
+    {
+      "id": "Lum-11",
+      "category": "humor",
+      "text": "Piscar para um vagalume rende uma conversa comprida."
+    },
+    {
+      "id": "Lum-12",
+      "category": "humor",
+      "text": "Tentei iluminar meu próprio nariz. Fiquei vesgo."
+    },
+    {
+      "id": "Lum-13",
+      "category": "humor",
+      "text": "A mariposa achou que eu fosse a recepção da lua."
+    },
+    {
+      "id": "Lum-14",
+      "category": "humor",
+      "text": "Meu reflexo chegou à poça antes de mim. Muito apressado."
+    },
+    {
+      "id": "Lum-15",
+      "category": "humor",
+      "text": "Fiquei atrás da placa e inventei letras luminosas sem querer."
+    },
+    {
+      "id": "Lum-16",
+      "category": "humor",
+      "text": "Assoprei a lanterna por costume. Quem quase apagou fui eu."
+    },
+    {
+      "id": "Lum-17",
+      "category": "curiosidade",
+      "text": "Quantos tons de dourado você enxerga nesta folha?"
+    },
+    {
+      "id": "Lum-18",
+      "category": "curiosidade",
+      "text": "Será que a luz muda de cheiro quando atravessa um limoeiro?"
+    },
+    {
+      "id": "Lum-19",
+      "category": "curiosidade",
+      "text": "A sombra do poste toca a tela antes do pôr do sol."
+    },
+    {
+      "id": "Lum-20",
+      "category": "curiosidade",
+      "text": "Olha como a poeira só aparece dentro do raio de sol."
+    },
+    {
+      "id": "Lum-21",
+      "category": "curiosidade",
+      "text": "Um pingo faz minha luz parecer duas. Como pode?"
+    },
+    {
+      "id": "Lum-22",
+      "category": "curiosidade",
+      "text": "Já percebeu que os olhos se acostumam com a penumbra?"
+    },
+    {
+      "id": "Lum-23",
+      "category": "curiosidade",
+      "text": "A casca clara da bétula guarda o último brilho."
+    },
+    {
+      "id": "Lum-24",
+      "category": "curiosidade",
+      "text": "Dá para adivinhar o formato da folha só pela sombra?"
+    },
+    {
+      "id": "Lum-25",
+      "category": "mem?ria",
+      "text": "Encontrei Mimo tentando polir uma pedra até ela acender."
+    },
+    {
+      "id": "Lum-26",
+      "category": "mem?ria",
+      "text": "Ontem uma coruja pousou perto da lanterna. Ficamos acordados juntos."
+    },
+    {
+      "id": "Lum-27",
+      "category": "mem?ria",
+      "text": "Já guiei um besouro perdido até um tronco que eu também não conhecia."
+    },
+    {
+      "id": "Lum-28",
+      "category": "mem?ria",
+      "text": "A primeira noite aqui coube inteira numa gota de orvalho."
+    },
+    {
+      "id": "Lum-29",
+      "category": "mem?ria",
+      "text": "Nilo desenhou meu retrato com o lado amarelo de uma folha."
+    },
+    {
+      "id": "Lum-30",
+      "category": "mem?ria",
+      "text": "Uma vez fiquei preso numa roda de mariposas muito educadas."
+    },
+    {
+      "id": "Lum-31",
+      "category": "mem?ria",
+      "text": "Aprendi o atalho da vila com uma criança que vinha trazer pão."
+    },
+    {
+      "id": "Lum-32",
+      "category": "mem?ria",
+      "text": "Lembro de quando só havia um graveto no lugar dessa lanterna."
+    },
+    {
+      "id": "Lum-33",
+      "category": "contempla??o",
+      "text": "Tem claridade que convida mais quando é pequena."
+    },
+    {
+      "id": "Lum-34",
+      "category": "contempla??o",
+      "text": "Gosto do intervalo entre o fim do dia e a primeira estrela."
+    },
+    {
+      "id": "Lum-35",
+      "category": "contempla??o",
+      "text": "A trilha continua sendo nossa conhecida no escuro."
+    },
+    {
+      "id": "Lum-36",
+      "category": "contempla??o",
+      "text": "Uma luz emprestada também ilumina quem oferece."
+    },
+    {
+      "id": "Lum-37",
+      "category": "contempla??o",
+      "text": "Quando o sol nasce, eu ganho tempo para reparar nas cores."
+    },
+    {
+      "id": "Lum-38",
+      "category": "contempla??o",
+      "text": "Ficar quietinho deixa a clareira chegar mais perto."
+    },
+    {
+      "id": "Lum-39",
+      "category": "contempla??o",
+      "text": "Cada volta à lanterna traz alguém um pouco diferente."
+    },
+    {
+      "id": "Lum-40",
+      "category": "contempla??o",
+      "text": "Talvez a noite seja um jeito de ouvir melhor."
+    }
+  ],
+  "Mimo": [
+    {
+      "id": "Mimo-01",
+      "category": "acolhimento",
+      "text": "Escolhe uma pedra para segurar enquanto a gente conversa."
+    },
+    {
+      "id": "Mimo-02",
+      "category": "acolhimento",
+      "text": "Esta aqui cabe direitinho na dobra da mão."
+    },
+    {
+      "id": "Mimo-03",
+      "category": "acolhimento",
+      "text": "Tem um lugar seco atrás do meu cesto."
+    },
+    {
+      "id": "Mimo-04",
+      "category": "acolhimento",
+      "text": "Trouxe água para lavar os achados. Quer ver a cor de verdade?"
+    },
+    {
+      "id": "Mimo-05",
+      "category": "acolhimento",
+      "text": "Pode deixar seu graveto perto dos meus."
+    },
+    {
+      "id": "Mimo-06",
+      "category": "acolhimento",
+      "text": "A pedrinha com pinta veio te dar bom dia."
+    },
+    {
+      "id": "Mimo-07",
+      "category": "acolhimento",
+      "text": "Se quiser, eu mostro onde os seixos ficam lisos."
+    },
+    {
+      "id": "Mimo-08",
+      "category": "acolhimento",
+      "text": "Guardei uma conchinha que parece uma orelha. Conta um segredo baixinho."
+    },
+    {
+      "id": "Mimo-09",
+      "category": "humor",
+      "text": "Minha pedra favorita ficou em segundo lugar para ela mesma."
+    },
+    {
+      "id": "Mimo-10",
+      "category": "humor",
+      "text": "Organizei a coleção por peso. Agora não consigo levantar a organização."
+    },
+    {
+      "id": "Mimo-11",
+      "category": "humor",
+      "text": "O seixo saiu rolando durante a reunião. Discordou da pauta."
+    },
+    {
+      "id": "Mimo-12",
+      "category": "humor",
+      "text": "Fiz uma cama para a pedra. Ela dorme feito gente cansada."
+    },
+    {
+      "id": "Mimo-13",
+      "category": "humor",
+      "text": "A pedra achatada quer trabalhar como prato."
+    },
+    {
+      "id": "Mimo-14",
+      "category": "humor",
+      "text": "Perdi uma pedra camuflada de chão. Talento impressionante."
+    },
+    {
+      "id": "Mimo-15",
+      "category": "humor",
+      "text": "Meu bolso tilinta tanto que os pássaros pensam que é hora do recreio."
+    },
+    {
+      "id": "Mimo-16",
+      "category": "humor",
+      "text": "Esta pedra tem cara de pão, mas a manteiga discorda."
+    },
+    {
+      "id": "Mimo-17",
+      "category": "curiosidade",
+      "text": "Por que uma pedra molhada parece recém-pintada?"
+    },
+    {
+      "id": "Mimo-18",
+      "category": "curiosidade",
+      "text": "Já encontrou um risco que atravessa dois lados do seixo?"
+    },
+    {
+      "id": "Mimo-19",
+      "category": "curiosidade",
+      "text": "Se eu quebrasse o silêncio, ele teria pedacinhos assim?"
+    },
+    {
+      "id": "Mimo-20",
+      "category": "curiosidade",
+      "text": "Dois grãos de areia fazem um monte ou uma dupla?"
+    },
+    {
+      "id": "Mimo-21",
+      "category": "curiosidade",
+      "text": "Esta pesa mais do que parece. Onde ela esconde o peso?"
+    },
+    {
+      "id": "Mimo-22",
+      "category": "curiosidade",
+      "text": "Por que as pedras do riacho quase nunca têm quinas?"
+    },
+    {
+      "id": "Mimo-23",
+      "category": "curiosidade",
+      "text": "Um mineral pode guardar uma bolha por dentro?"
+    },
+    {
+      "id": "Mimo-24",
+      "category": "curiosidade",
+      "text": "Olha este pontinho que só brilha de lado."
+    },
+    {
+      "id": "Mimo-25",
+      "category": "mem?ria",
+      "text": "Achei uma pedra na botina e passei a manhã mancando até o tesouro."
+    },
+    {
+      "id": "Mimo-26",
+      "category": "mem?ria",
+      "text": "Minha primeira coleção cabia numa casca de noz."
+    },
+    {
+      "id": "Mimo-27",
+      "category": "mem?ria",
+      "text": "Bento me deu um seixo que a fonte arredondou durante anos."
+    },
+    {
+      "id": "Mimo-28",
+      "category": "mem?ria",
+      "text": "Certa vez uma “pedra” se levantou e saiu andando. Era um cágado."
+    },
+    {
+      "id": "Mimo-29",
+      "category": "mem?ria",
+      "text": "Fiz um círculo para brincar e uma flor nasceu bem no meio."
+    },
+    {
+      "id": "Mimo-30",
+      "category": "mem?ria",
+      "text": "Pipo trocou um botão por uma pedra com dois furos. Ficamos ambos de casaco fechado."
+    },
+    {
+      "id": "Mimo-31",
+      "category": "mem?ria",
+      "text": "Lavei um achado e apareceu um desenho que parecia um barco."
+    },
+    {
+      "id": "Mimo-32",
+      "category": "mem?ria",
+      "text": "O cesto velho virou jardim. Ainda visito minhas pedrinhas lá."
+    },
+    {
+      "id": "Mimo-33",
+      "category": "contempla??o",
+      "text": "Uma lasquinha basta para mudar o jeito de um seixo ficar em pé."
+    },
+    {
+      "id": "Mimo-34",
+      "category": "contempla??o",
+      "text": "Gosto do peso que me lembra de andar devagar."
+    },
+    {
+      "id": "Mimo-35",
+      "category": "contempla??o",
+      "text": "Talvez colecionar seja prestar atenção mais de uma vez."
+    },
+    {
+      "id": "Mimo-36",
+      "category": "contempla??o",
+      "text": "Um achado guardado no bolso vira lembrança antes de chegar em casa."
+    },
+    {
+      "id": "Mimo-37",
+      "category": "contempla??o",
+      "text": "Às vezes devolvo uma pedra para encontrar a paisagem inteira."
+    },
+    {
+      "id": "Mimo-38",
+      "category": "contempla??o",
+      "text": "Duas pedrinhas batendo fazem um som que nenhuma faz sozinha."
+    },
+    {
+      "id": "Mimo-39",
+      "category": "contempla??o",
+      "text": "O chão tem histórias que não ligam de esperar."
+    },
+    {
+      "id": "Mimo-40",
+      "category": "contempla??o",
+      "text": "A mais bonita hoje foi uma que deixei no caminho."
+    }
+  ],
+  "Nilo": [
+    {
+      "id": "Nilo-01",
+      "category": "acolhimento",
+      "text": "Tenho um lápis curtinho que escreve tão bem quanto o grande."
+    },
+    {
+      "id": "Nilo-02",
+      "category": "acolhimento",
+      "text": "Pode usar a página da direita. A esquerda já tem um besouro desenhado."
+    },
+    {
+      "id": "Nilo-03",
+      "category": "acolhimento",
+      "text": "Se quiser contar alguma coisa, eu fecho o caderno."
+    },
+    {
+      "id": "Nilo-04",
+      "category": "acolhimento",
+      "text": "A sombra junto ao tronco é boa para escrever."
+    },
+    {
+      "id": "Nilo-05",
+      "category": "acolhimento",
+      "text": "Esta fita marca a volta para a clareira."
+    },
+    {
+      "id": "Nilo-06",
+      "category": "acolhimento",
+      "text": "Posso desenhar o caminho na palma da sua mão."
+    },
+    {
+      "id": "Nilo-07",
+      "category": "acolhimento",
+      "text": "Leva uma folha em branco para o passeio."
+    },
+    {
+      "id": "Nilo-08",
+      "category": "acolhimento",
+      "text": "Senta um pouco. Ainda não dei título à tarde."
+    },
+    {
+      "id": "Nilo-09",
+      "category": "humor",
+      "text": "Anotei onde guardei meu lápis. Agora preciso de um lápis para atualizar a nota."
+    },
+    {
+      "id": "Nilo-10",
+      "category": "humor",
+      "text": "A página em branco ganhou um concurso de silêncio."
+    },
+    {
+      "id": "Nilo-11",
+      "category": "humor",
+      "text": "Minha letra corre quando o assunto anda depressa."
+    },
+    {
+      "id": "Nilo-12",
+      "category": "humor",
+      "text": "O rascunho ficou tão caprichado que a cópia pediu demissão."
+    },
+    {
+      "id": "Nilo-13",
+      "category": "humor",
+      "text": "Escrevi “lembrar de esquecer”. Até agora estou cumprindo pela metade."
+    },
+    {
+      "id": "Nilo-14",
+      "category": "humor",
+      "text": "Guardei uma pena entre as folhas. O caderno ensaia voo."
+    },
+    {
+      "id": "Nilo-15",
+      "category": "humor",
+      "text": "Meu ponto-final rolou ladeira abaixo e virou reticências."
+    },
+    {
+      "id": "Nilo-16",
+      "category": "humor",
+      "text": "Numerei a capa por distração. Livro nenhum ficou tão bem localizado."
+    },
+    {
+      "id": "Nilo-17",
+      "category": "curiosidade",
+      "text": "A mesma palavra parece outra quando escrita com carvão?"
+    },
+    {
+      "id": "Nilo-18",
+      "category": "curiosidade",
+      "text": "Quantas curvas cabem no desenho de uma trilha?"
+    },
+    {
+      "id": "Nilo-19",
+      "category": "curiosidade",
+      "text": "O vento vira mais páginas para frente ou para trás?"
+    },
+    {
+      "id": "Nilo-20",
+      "category": "curiosidade",
+      "text": "Esse rastro de besouro parece uma assinatura. De quem será?"
+    },
+    {
+      "id": "Nilo-21",
+      "category": "curiosidade",
+      "text": "Se desenhar o som da ponte, você faria riscos ou círculos?"
+    },
+    {
+      "id": "Nilo-22",
+      "category": "curiosidade",
+      "text": "O nome da árvore muda a cor que a gente escolhe para pintá-la?"
+    },
+    {
+      "id": "Nilo-23",
+      "category": "curiosidade",
+      "text": "Uma seta sem papel ainda sabe apontar?"
+    },
+    {
+      "id": "Nilo-24",
+      "category": "curiosidade",
+      "text": "Onde acaba o desenho e começa a mancha de chuva?"
+    },
+    {
+      "id": "Nilo-25",
+      "category": "mem?ria",
+      "text": "Já fiz um mapa que esqueceu de mostrar o lugar onde eu estava."
+    },
+    {
+      "id": "Nilo-26",
+      "category": "mem?ria",
+      "text": "O primeiro caderno foi costurado com linha de pipa."
+    },
+    {
+      "id": "Nilo-27",
+      "category": "mem?ria",
+      "text": "Lia secou uma página encharcada entre duas tábuas da oficina."
+    },
+    {
+      "id": "Nilo-28",
+      "category": "mem?ria",
+      "text": "Encontrei uma lista antiga com “ver o lago”. Fui no mesmo dia."
+    },
+    {
+      "id": "Nilo-29",
+      "category": "mem?ria",
+      "text": "Anotei um sonho na manga do pijama. A lavagem guardou o segredo."
+    },
+    {
+      "id": "Nilo-30",
+      "category": "mem?ria",
+      "text": "Um passarinho pisou no desenho. Decidi que era a assinatura dele."
+    },
+    {
+      "id": "Nilo-31",
+      "category": "mem?ria",
+      "text": "Conheci Brisa tentando seguir uma seta feita de folhas."
+    },
+    {
+      "id": "Nilo-32",
+      "category": "mem?ria",
+      "text": "Ontem usei uma folha dobrada para marcar outra folha dobrada."
+    },
+    {
+      "id": "Nilo-33",
+      "category": "contempla??o",
+      "text": "Escrevo para deixar uma porta aberta para meu eu de amanhã."
+    },
+    {
+      "id": "Nilo-34",
+      "category": "contempla??o",
+      "text": "O risco apagado também ajuda a entender o desenho."
+    },
+    {
+      "id": "Nilo-35",
+      "category": "contempla??o",
+      "text": "Tem coisa que lembro melhor quando esqueço de anotar."
+    },
+    {
+      "id": "Nilo-36",
+      "category": "contempla??o",
+      "text": "Uma página vazia não tem pressa de escolher assunto."
+    },
+    {
+      "id": "Nilo-37",
+      "category": "contempla??o",
+      "text": "Um mapa bem pequeno pode guardar um passeio comprido."
+    },
+    {
+      "id": "Nilo-38",
+      "category": "contempla??o",
+      "text": "Quando releio, ouço o lugar onde escrevi."
+    },
+    {
+      "id": "Nilo-39",
+      "category": "contempla??o",
+      "text": "Anotar o nome de alguém é uma maneira de esperar encontrá-lo de novo."
+    },
+    {
+      "id": "Nilo-40",
+      "category": "contempla??o",
+      "text": "Até a margem pode virar começo."
+    }
+  ],
+  "Lia": [
+    {
+      "id": "Lia-01",
+      "category": "acolhimento",
+      "text": "Pisa no meio da tábua clara. Ela tem o som mais bonito."
+    },
+    {
+      "id": "Lia-02",
+      "category": "acolhimento",
+      "text": "Pode apoiar a mochila no corrimão baixo."
+    },
+    {
+      "id": "Lia-03",
+      "category": "acolhimento",
+      "text": "Acabei de lixar essa ponta. Agora a manga passa sem prender."
+    },
+    {
+      "id": "Lia-04",
+      "category": "acolhimento",
+      "text": "A água está baixa. Dá para enxergar o fundo entre as tábuas."
+    },
+    {
+      "id": "Lia-05",
+      "category": "acolhimento",
+      "text": "Quer segurar a fita enquanto eu meço?"
+    },
+    {
+      "id": "Lia-06",
+      "category": "acolhimento",
+      "text": "Tem sombra boa do outro lado da ponte."
+    },
+    {
+      "id": "Lia-07",
+      "category": "acolhimento",
+      "text": "Guardei um pano seco para os dias de neblina."
+    },
+    {
+      "id": "Lia-08",
+      "category": "acolhimento",
+      "text": "Vamos ouvir um instante antes de atravessar?"
+    },
+    {
+      "id": "Lia-09",
+      "category": "humor",
+      "text": "A ponte gemeu quando falei em fazer cócegas com a lixa."
+    },
+    {
+      "id": "Lia-10",
+      "category": "humor",
+      "text": "Minha régua está cansada de conversas compridas."
+    },
+    {
+      "id": "Lia-11",
+      "category": "humor",
+      "text": "Um prego torto pediu para virar gancho. Acabou empregado."
+    },
+    {
+      "id": "Lia-12",
+      "category": "humor",
+      "text": "Escrevi “frente” dos dois lados da caixa. Agora ela é muito decidida."
+    },
+    {
+      "id": "Lia-13",
+      "category": "humor",
+      "text": "A trena se encolheu quando viu o tamanho da ponte."
+    },
+    {
+      "id": "Lia-14",
+      "category": "humor",
+      "text": "O martelo ganhou uma fita. Era aniversário da bancada."
+    },
+    {
+      "id": "Lia-15",
+      "category": "humor",
+      "text": "Tentei alinhar a fila dos patos. Eles preferem a correnteza."
+    },
+    {
+      "id": "Lia-16",
+      "category": "humor",
+      "text": "Essa tábua range em dó. Ainda procuro o resto da escala."
+    },
+    {
+      "id": "Lia-17",
+      "category": "curiosidade",
+      "text": "Quanto da ponte fica escondido debaixo dos nossos pés?"
+    },
+    {
+      "id": "Lia-18",
+      "category": "curiosidade",
+      "text": "O som da água muda quando a gente encosta a orelha na madeira?"
+    },
+    {
+      "id": "Lia-19",
+      "category": "curiosidade",
+      "text": "Por que a madeira molhada ganha um desenho novo?"
+    },
+    {
+      "id": "Lia-20",
+      "category": "curiosidade",
+      "text": "Qual tábua você acha que recebe o primeiro sol?"
+    },
+    {
+      "id": "Lia-21",
+      "category": "curiosidade",
+      "text": "O riacho faz curva. A ponte precisa imaginar a reta?"
+    },
+    {
+      "id": "Lia-22",
+      "category": "curiosidade",
+      "text": "Uma ponte bem curta ainda dá tempo de mudar de ideia?"
+    },
+    {
+      "id": "Lia-23",
+      "category": "curiosidade",
+      "text": "Viu a marca antiga da água no pilar?"
+    },
+    {
+      "id": "Lia-24",
+      "category": "curiosidade",
+      "text": "Dá para reconhecer os passos de alguém só pela cadência?"
+    },
+    {
+      "id": "Lia-25",
+      "category": "mem?ria",
+      "text": "No meu primeiro reparo passei o dia inteiro escolhendo o prego."
+    },
+    {
+      "id": "Lia-26",
+      "category": "mem?ria",
+      "text": "Nilo fez um desenho da ponte por baixo. Teve de vir de barco."
+    },
+    {
+      "id": "Lia-27",
+      "category": "mem?ria",
+      "text": "Uma folha ficou presa neste nó durante todo o inverno."
+    },
+    {
+      "id": "Lia-28",
+      "category": "mem?ria",
+      "text": "Já atravessamos uma mesa inteira para festejar na outra margem."
+    },
+    {
+      "id": "Lia-29",
+      "category": "mem?ria",
+      "text": "Aprendi a medir alinhando pedacinhos de barbante."
+    },
+    {
+      "id": "Lia-30",
+      "category": "mem?ria",
+      "text": "Orvalho encontrou o lápis que deixei cair no riacho três dias antes."
+    },
+    {
+      "id": "Lia-31",
+      "category": "mem?ria",
+      "text": "A tábua mais velha veio de um celeiro pintado de azul."
+    },
+    {
+      "id": "Lia-32",
+      "category": "mem?ria",
+      "text": "Ontem um menino contou as frestas para esquecer o medo de atravessar."
+    },
+    {
+      "id": "Lia-33",
+      "category": "contempla??o",
+      "text": "Cuidar da ponte é cuidar de encontros que eu nem chego a ver."
+    },
+    {
+      "id": "Lia-34",
+      "category": "contempla??o",
+      "text": "Dois lados do rio podem dividir a mesma sombra."
+    },
+    {
+      "id": "Lia-35",
+      "category": "contempla??o",
+      "text": "Quando tudo encaixa, o melhor barulho é nenhum."
+    },
+    {
+      "id": "Lia-36",
+      "category": "contempla??o",
+      "text": "Uma travessia curta pode mudar o resto do passeio."
+    },
+    {
+      "id": "Lia-37",
+      "category": "contempla??o",
+      "text": "Nem sempre quem constrói é quem atravessa primeiro."
+    },
+    {
+      "id": "Lia-38",
+      "category": "contempla??o",
+      "text": "A madeira cede um pouquinho. É assim que ela aguenta."
+    },
+    {
+      "id": "Lia-39",
+      "category": "contempla??o",
+      "text": "Gosto de pensar onde vão parar os passos que passam aqui."
+    },
+    {
+      "id": "Lia-40",
+      "category": "contempla??o",
+      "text": "Uma ponte começa bem antes da primeira tábua."
+    }
+  ],
+  "Orvalho": [
+    {
+      "id": "Orvalho-01",
+      "category": "acolhimento",
+      "text": "Escolhi um canto onde a grama já secou. Cabe você."
+    },
+    {
+      "id": "Orvalho-02",
+      "category": "acolhimento",
+      "text": "Pode chegar sem tirar os sapatos. O lago recebe assim mesmo."
+    },
+    {
+      "id": "Orvalho-03",
+      "category": "acolhimento",
+      "text": "A melhor vista daqui é a que aparece quando a gente senta."
+    },
+    {
+      "id": "Orvalho-04",
+      "category": "acolhimento",
+      "text": "Tem uma pedra morna para apoiar as costas."
+    },
+    {
+      "id": "Orvalho-05",
+      "category": "acolhimento",
+      "text": "Vou falar baixinho. Os patos acabaram de se acomodar."
+    },
+    {
+      "id": "Orvalho-06",
+      "category": "acolhimento",
+      "text": "Se ficar até a próxima ondinha, eu fico também."
+    },
+    {
+      "id": "Orvalho-07",
+      "category": "acolhimento",
+      "text": "A água gelada acorda a ponta dos dedos."
+    },
+    {
+      "id": "Orvalho-08",
+      "category": "acolhimento",
+      "text": "Fiz espaço no banco sem acordar a lagartixa."
+    },
+    {
+      "id": "Orvalho-09",
+      "category": "humor",
+      "text": "Minha agenda tem um compromisso com esta sombra. Podemos remarcar para sombra maior."
+    },
+    {
+      "id": "Orvalho-10",
+      "category": "humor",
+      "text": "Fui jogar conversa fora. O lago devolveu com eco."
+    },
+    {
+      "id": "Orvalho-11",
+      "category": "humor",
+      "text": "Um pato dormiu durante minha palestra sobre descanso."
+    },
+    {
+      "id": "Orvalho-12",
+      "category": "humor",
+      "text": "Quis chegar antes do meu reflexo. Empatamos de novo."
+    },
+    {
+      "id": "Orvalho-13",
+      "category": "humor",
+      "text": "O lago está deitado desde cedo. Excelente exemplo."
+    },
+    {
+      "id": "Orvalho-14",
+      "category": "humor",
+      "text": "Meu alarme é uma rã. Ela só trabalha no fim da tarde."
+    },
+    {
+      "id": "Orvalho-15",
+      "category": "humor",
+      "text": "Uma folha me ultrapassou. A correnteza tem seus compromissos."
+    },
+    {
+      "id": "Orvalho-16",
+      "category": "humor",
+      "text": "Conto peixes para dormir. Eles desaparecem quando chega a melhor parte."
+    },
+    {
+      "id": "Orvalho-17",
+      "category": "curiosidade",
+      "text": "O lago tem fundo, mas onde começa a superfície?"
+    },
+    {
+      "id": "Orvalho-18",
+      "category": "curiosidade",
+      "text": "Você vê primeiro a nuvem ou a água que reflete a nuvem?"
+    },
+    {
+      "id": "Orvalho-19",
+      "category": "curiosidade",
+      "text": "Por que os círculos da chuva não se empilham?"
+    },
+    {
+      "id": "Orvalho-20",
+      "category": "curiosidade",
+      "text": "Um peixe nota a passagem da sombra de um pássaro?"
+    },
+    {
+      "id": "Orvalho-21",
+      "category": "curiosidade",
+      "text": "Qual som chega mais longe numa tarde sem vento?"
+    },
+    {
+      "id": "Orvalho-22",
+      "category": "curiosidade",
+      "text": "Olha o caminho da bolha. Ela sempre encontra o alto."
+    },
+    {
+      "id": "Orvalho-23",
+      "category": "curiosidade",
+      "text": "De manhã o lago parece azul perto e prata longe. De onde vem a troca?"
+    },
+    {
+      "id": "Orvalho-24",
+      "category": "curiosidade",
+      "text": "A margem muda de lugar quando a água sobe. O banco continua na beira?"
+    },
+    {
+      "id": "Orvalho-25",
+      "category": "mem?ria",
+      "text": "Quando eu era pequeno, achava que a lua tinha caído aqui dentro."
+    },
+    {
+      "id": "Orvalho-26",
+      "category": "mem?ria",
+      "text": "Brisa me trouxe uma folha que ainda lembrava a árvore pelo cheiro."
+    },
+    {
+      "id": "Orvalho-27",
+      "category": "mem?ria",
+      "text": "Já esperei um peixe saltar e vi uma lontra bocejar no lugar."
+    },
+    {
+      "id": "Orvalho-28",
+      "category": "mem?ria",
+      "text": "Um dia sentei tão quieto que um grilo usou meu joelho de palco."
+    },
+    {
+      "id": "Orvalho-29",
+      "category": "mem?ria",
+      "text": "Tenho a marca de uma caneca na pedra do piquenique de outono."
+    },
+    {
+      "id": "Orvalho-30",
+      "category": "mem?ria",
+      "text": "Uma noite contamos estrelas na água até um pato refazer o céu."
+    },
+    {
+      "id": "Orvalho-31",
+      "category": "mem?ria",
+      "text": "Lia procurou um lápis no lago. Veio boiando como um pequeno remo."
+    },
+    {
+      "id": "Orvalho-32",
+      "category": "mem?ria",
+      "text": "Antes havia um salgueiro aqui. O banco ainda ganha folhas dos vizinhos."
+    },
+    {
+      "id": "Orvalho-33",
+      "category": "contempla??o",
+      "text": "Para ouvir a água às vezes preciso parar de procurar um som."
+    },
+    {
+      "id": "Orvalho-34",
+      "category": "contempla??o",
+      "text": "A paisagem muda mesmo quando eu fico no mesmo banco."
+    },
+    {
+      "id": "Orvalho-35",
+      "category": "contempla??o",
+      "text": "O silêncio do lago vem cheio de barulhinhos."
+    },
+    {
+      "id": "Orvalho-36",
+      "category": "contempla??o",
+      "text": "Até a onda que volta encontra outra margem."
+    },
+    {
+      "id": "Orvalho-37",
+      "category": "contempla??o",
+      "text": "Há tardes que pedem uma pergunta e tardes que pedem um gole."
+    },
+    {
+      "id": "Orvalho-38",
+      "category": "contempla??o",
+      "text": "Gosto dos planos que deixam um espaço para olhar ao redor."
+    },
+    {
+      "id": "Orvalho-39",
+      "category": "contempla??o",
+      "text": "O reflexo não precisa segurar a nuvem para guardá-la um instante."
+    },
+    {
+      "id": "Orvalho-40",
+      "category": "contempla??o",
+      "text": "Descansar aqui me devolve a vontade de caminhar."
+    }
+  ],
+  "Tuli": [
+    {
+      "id": "Tuli-01",
+      "category": "acolhimento",
+      "text": "Se seguir minha fita laranja, vai achar a trilha mais seca."
+    },
+    {
+      "id": "Tuli-02",
+      "category": "acolhimento",
+      "text": "Trouxe castanhas para dividir no próximo desvio."
+    },
+    {
+      "id": "Tuli-03",
+      "category": "acolhimento",
+      "text": "Vamos até a curva só para descobrir a vista?"
+    },
+    {
+      "id": "Tuli-04",
+      "category": "acolhimento",
+      "text": "Se cansar, tenho um mapa que também serve de almofada."
+    },
+    {
+      "id": "Tuli-05",
+      "category": "acolhimento",
+      "text": "O cogumelo lilás fica logo depois do tronco baixo. Olha sem colher."
+    },
+    {
+      "id": "Tuli-06",
+      "category": "acolhimento",
+      "text": "Guardei uma frutinha para a volta. Podemos repartir."
+    },
+    {
+      "id": "Tuli-07",
+      "category": "acolhimento",
+      "text": "A pedra chata marca o caminho do lago."
+    },
+    {
+      "id": "Tuli-08",
+      "category": "acolhimento",
+      "text": "Por aqui dá para passar sem molhar a barra da roupa."
+    },
+    {
+      "id": "Tuli-09",
+      "category": "humor",
+      "text": "Meu atalho só acrescentou duas colinas."
+    },
+    {
+      "id": "Tuli-10",
+      "category": "humor",
+      "text": "Tenho excelente direção. O problema são as bifurcações."
+    },
+    {
+      "id": "Tuli-11",
+      "category": "humor",
+      "text": "O cogumelo de chapéu largo não me convidou para debaixo dele."
+    },
+    {
+      "id": "Tuli-12",
+      "category": "humor",
+      "text": "Fiz uma placa dizendo “você está aqui”. Funcionou em todos os lugares."
+    },
+    {
+      "id": "Tuli-13",
+      "category": "humor",
+      "text": "Meu mapa e eu concordamos em discordar sobre o norte."
+    },
+    {
+      "id": "Tuli-14",
+      "category": "humor",
+      "text": "Saí para buscar um graveto e voltei com um itinerário."
+    },
+    {
+      "id": "Tuli-15",
+      "category": "humor",
+      "text": "Treinei andar em círculos. Estou de volta à primeira aula."
+    },
+    {
+      "id": "Tuli-16",
+      "category": "humor",
+      "text": "O lanche sumiu na excursão. As migalhas apontam para mim."
+    },
+    {
+      "id": "Tuli-17",
+      "category": "curiosidade",
+      "text": "Por que alguns cogumelos nascem em roda?"
+    },
+    {
+      "id": "Tuli-18",
+      "category": "curiosidade",
+      "text": "As raízes de duas árvores saberiam trocar de caminho?"
+    },
+    {
+      "id": "Tuli-19",
+      "category": "curiosidade",
+      "text": "Esta trilha é mais comprida na ida ou só parece?"
+    },
+    {
+      "id": "Tuli-20",
+      "category": "curiosidade",
+      "text": "Quantos tons de laranja cabem num único chapéu de fungo?"
+    },
+    {
+      "id": "Tuli-21",
+      "category": "curiosidade",
+      "text": "Por que um desvio parece convite quando a gente tem tempo?"
+    },
+    {
+      "id": "Tuli-22",
+      "category": "curiosidade",
+      "text": "Um mapa das formigas incluiria esta pedrinha como morro?"
+    },
+    {
+      "id": "Tuli-23",
+      "category": "curiosidade",
+      "text": "Consegue distinguir o cheiro da trilha do lago e o da ponte?"
+    },
+    {
+      "id": "Tuli-24",
+      "category": "curiosidade",
+      "text": "Já viu que os galhos altos se cruzam onde os caminhos se separam?"
+    },
+    {
+      "id": "Tuli-25",
+      "category": "mem?ria",
+      "text": "Ontem segui um rastro até descobrir que era meu da véspera."
+    },
+    {
+      "id": "Tuli-26",
+      "category": "mem?ria",
+      "text": "Marquei a volta com fitinhas. O vento montou uma festa no galho errado."
+    },
+    {
+      "id": "Tuli-27",
+      "category": "mem?ria",
+      "text": "Pipo me pediu um tesouro distante. Trouxe um cogumelo desenhado na hora."
+    },
+    {
+      "id": "Tuli-28",
+      "category": "mem?ria",
+      "text": "No meu primeiro passeio eu contava curvas. Faltaram dedos na terceira trilha."
+    },
+    {
+      "id": "Tuli-29",
+      "category": "mem?ria",
+      "text": "Uma vez encontrei uma clareira inteira procurando uma bota."
+    },
+    {
+      "id": "Tuli-30",
+      "category": "mem?ria",
+      "text": "Aprendi a voltar pelo cheiro do pão da Luma."
+    },
+    {
+      "id": "Tuli-31",
+      "category": "mem?ria",
+      "text": "Desenhei um mapa na areia. A chuva transformou o lago em oceano."
+    },
+    {
+      "id": "Tuli-32",
+      "category": "mem?ria",
+      "text": "Vi uma fila de lesmas atravessar a trilha. Foi um desfile com intervalo."
+    },
+    {
+      "id": "Tuli-33",
+      "category": "contempla??o",
+      "text": "Toda curva esconde um pouquinho da continuação."
+    },
+    {
+      "id": "Tuli-34",
+      "category": "contempla??o",
+      "text": "Conheço melhor meu caminho quando mostro a alguém."
+    },
+    {
+      "id": "Tuli-35",
+      "category": "contempla??o",
+      "text": "Um desvio pode ficar tão querido que vira a rota de sempre."
+    },
+    {
+      "id": "Tuli-36",
+      "category": "contempla??o",
+      "text": "Gosto da hora em que a trilha conhecida ganha uma folha diferente."
+    },
+    {
+      "id": "Tuli-37",
+      "category": "contempla??o",
+      "text": "Às vezes vale voltar pelo mesmo caminho só para ver o outro lado das árvores."
+    },
+    {
+      "id": "Tuli-38",
+      "category": "contempla??o",
+      "text": "Tem lugar que a gente encontra sem saber que procurava."
+    },
+    {
+      "id": "Tuli-39",
+      "category": "contempla??o",
+      "text": "Chegar é bom. Levar o lanche para passear também."
+    },
+    {
+      "id": "Tuli-40",
+      "category": "contempla??o",
+      "text": "Não preciso guardar todas as curvas para lembrar que gostei do passeio."
+    }
+  ],
+  "Brisa": [
+    {
+      "id": "Brisa-01",
+      "category": "acolhimento",
+      "text": "Chega para cá. Dá para sentir o vento antes de ouvir as folhas."
+    },
+    {
+      "id": "Brisa-02",
+      "category": "acolhimento",
+      "text": "Tenho uma fita leve para você testar a direção do ar."
+    },
+    {
+      "id": "Brisa-03",
+      "category": "acolhimento",
+      "text": "Segura o chapéu na curva. Ali o vento fica brincalhão."
+    },
+    {
+      "id": "Brisa-04",
+      "category": "acolhimento",
+      "text": "Pode contar seu segredo baixinho para este tronco oco."
+    },
+    {
+      "id": "Brisa-05",
+      "category": "acolhimento",
+      "text": "Este lugar guarda sombra até quando a trilha pega sol."
+    },
+    {
+      "id": "Brisa-06",
+      "category": "acolhimento",
+      "text": "Quer ver a folha dançar sem encostar nela?"
+    },
+    {
+      "id": "Brisa-07",
+      "category": "acolhimento",
+      "text": "Tirei os gravetos do banco de raiz. Senta aqui."
+    },
+    {
+      "id": "Brisa-08",
+      "category": "acolhimento",
+      "text": "Se esperar comigo, vamos ouvir o bambu assobiar."
+    },
+    {
+      "id": "Brisa-09",
+      "category": "humor",
+      "text": "Meu penteado foi escolhido por uma rajada bastante segura de si."
+    },
+    {
+      "id": "Brisa-10",
+      "category": "humor",
+      "text": "Prendi o bilhete com uma pedra. O vento levou o assunto mesmo assim."
+    },
+    {
+      "id": "Brisa-11",
+      "category": "humor",
+      "text": "A árvore sacudiu as folhas quando elogiei. Acho que agradeceu com o corpo inteiro."
+    },
+    {
+      "id": "Brisa-12",
+      "category": "humor",
+      "text": "Treinei um assobio para o vento. Ele pediu uma versão mais curta."
+    },
+    {
+      "id": "Brisa-13",
+      "category": "humor",
+      "text": "Minha fita tentou amarrar a própria árvore."
+    },
+    {
+      "id": "Brisa-14",
+      "category": "humor",
+      "text": "A corrente de ar abriu o caderno justamente na fofoca."
+    },
+    {
+      "id": "Brisa-15",
+      "category": "humor",
+      "text": "Um galho baixinho cumprimenta todo chapéu que passa."
+    },
+    {
+      "id": "Brisa-16",
+      "category": "humor",
+      "text": "Dei nome à rajada. Foi embora antes da apresentação."
+    },
+    {
+      "id": "Brisa-17",
+      "category": "curiosidade",
+      "text": "O vento fica com o cheiro da árvore por onde passa?"
+    },
+    {
+      "id": "Brisa-18",
+      "category": "curiosidade",
+      "text": "Qual folha começa a tremer antes das outras?"
+    },
+    {
+      "id": "Brisa-19",
+      "category": "curiosidade",
+      "text": "Por que o bambu fino assobia mais alto que o grosso?"
+    },
+    {
+      "id": "Brisa-20",
+      "category": "curiosidade",
+      "text": "Já percebeu que a copa sabe da chuva antes da trilha?"
+    },
+    {
+      "id": "Brisa-21",
+      "category": "curiosidade",
+      "text": "Uma semente voa ou pega carona?"
+    },
+    {
+      "id": "Brisa-22",
+      "category": "curiosidade",
+      "text": "Duas árvores se encostam pelas raízes mesmo quando as copas não se tocam?"
+    },
+    {
+      "id": "Brisa-23",
+      "category": "curiosidade",
+      "text": "Qual o som de uma folha com uma gota nas costas?"
+    },
+    {
+      "id": "Brisa-24",
+      "category": "curiosidade",
+      "text": "O galho lembra a posição antiga depois que o vento vai embora?"
+    },
+    {
+      "id": "Brisa-25",
+      "category": "mem?ria",
+      "text": "Guardei uma pena que pousou sozinha no meu ombro."
+    },
+    {
+      "id": "Brisa-26",
+      "category": "mem?ria",
+      "text": "Nilo me emprestou um caderno. A primeira página aprendeu a planar."
+    },
+    {
+      "id": "Brisa-27",
+      "category": "mem?ria",
+      "text": "Uma tarde inteira vimos sementes brancas atravessar a ponte."
+    },
+    {
+      "id": "Brisa-28",
+      "category": "mem?ria",
+      "text": "Minha primeira flauta foi um talo oco que encontrei por acaso."
+    },
+    {
+      "id": "Brisa-29",
+      "category": "mem?ria",
+      "text": "Orvalho soube que eu vinha pelo farfalhar do meu casaco."
+    },
+    {
+      "id": "Brisa-30",
+      "category": "mem?ria",
+      "text": "Ontem uma folha rodou três vezes e aterrissou no lugar de onde saiu."
+    },
+    {
+      "id": "Brisa-31",
+      "category": "mem?ria",
+      "text": "Conheci Tuli seguindo uma fita que ninguém tinha amarrado."
+    },
+    {
+      "id": "Brisa-32",
+      "category": "mem?ria",
+      "text": "Um dia de vento forte levou todas as flores secas e deixou o cheiro."
+    },
+    {
+      "id": "Brisa-33",
+      "category": "contempla??o",
+      "text": "Escutar uma árvore pede uma paciência diferente de escutar uma porta."
+    },
+    {
+      "id": "Brisa-34",
+      "category": "contempla??o",
+      "text": "Às vezes o que muda na paisagem é só a direção do ar."
+    },
+    {
+      "id": "Brisa-35",
+      "category": "contempla??o",
+      "text": "A copa se dobra sem esquecer onde estão as raízes."
+    },
+    {
+      "id": "Brisa-36",
+      "category": "contempla??o",
+      "text": "Uma folha solta tem muitos caminhos até o chão."
+    },
+    {
+      "id": "Brisa-37",
+      "category": "contempla??o",
+      "text": "A brisa que passa por mim talvez ainda chegue à sua janela."
+    },
+    {
+      "id": "Brisa-38",
+      "category": "contempla??o",
+      "text": "O ar mais quieto também sustenta a asa."
+    },
+    {
+      "id": "Brisa-39",
+      "category": "contempla??o",
+      "text": "Tem lembrança que volta com um cheiro antes de voltar com um nome."
+    },
+    {
+      "id": "Brisa-40",
+      "category": "contempla??o",
+      "text": "Gosto de pensar que silêncio e farfalho pertencem à mesma árvore."
+    }
+  ]
+}

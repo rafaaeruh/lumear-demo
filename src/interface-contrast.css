@@ -1,0 +1,104 @@
+/* Keep foreground and background paired in every interaction state.
+   Scope to the UI sheets; do not affect the title art, journal, atlas or PDF canvas. */
+.book:not(.memory-album):not(.atlas):not(.station-practice):not(.blueprint-studio) {
+  color-scheme: dark;
+  --ui-ink: #fff0dc;
+  --ui-button: #493a54;
+  --ui-hover: #62506b;
+  --ui-active: #342940;
+  --ui-selected: #705778;
+  --ui-border: #b5a1bb;
+  --ui-ring: #ffdfa7;
+}
+.book.station-practice, .book.blueprint-studio {
+  color-scheme: light;
+  --ui-ink: #263b30;
+  --ui-button: #fffdf5;
+  --ui-hover: #e2ecd9;
+  --ui-active: #c8d9bf;
+  --ui-selected: #d3e3c9;
+  --ui-border: #83967d;
+  --ui-ring: #415f81;
+  color: var(--ui-ink);
+  background: #f6f1e4;
+}
+.book.blueprint-studio { --ui-button: #e5ecdc; }
+.book:is(.station-practice,.blueprint-studio) .book-head {
+  color: var(--ui-ink);
+  background: #e3eadb;
+  border-bottom: 1px solid #b8c3ab;
+}
+.book:is(.station-practice,.blueprint-studio) .book-body {
+  color: var(--ui-ink);
+  background: #f6f1e4;
+}
+/* Specificity is deliberately higher than the original global .book button:hover. */
+.book:not(.atlas):not(.memory-album):not(.reader):where(:not(.edy-dialog)) button {
+  color: var(--ui-ink);
+  background-color: var(--ui-button);
+  border-color: var(--ui-border);
+  -webkit-tap-highlight-color: transparent;
+}
+.book:not(.atlas):not(.memory-album):not(.reader):where(:not(.edy-dialog)) button:hover:not(:disabled) {
+  color: var(--ui-ink);
+  background-color: var(--ui-hover);
+}
+.book:not(.atlas):not(.memory-album):not(.reader):where(:not(.edy-dialog)) button[aria-pressed="true"] {
+  color: var(--ui-ink);
+  background-color: var(--ui-selected);
+  border-color: var(--ui-ring);
+}
+.book:not(.atlas):not(.memory-album):not(.reader):where(:not(.edy-dialog)) button:active:not(:disabled) {
+  color: var(--ui-ink);
+  background-color: var(--ui-active);
+  transform: none;
+}
+.book:not(.atlas):not(.memory-album):not(.reader):where(:not(.edy-dialog)) button:focus-visible {
+  color: var(--ui-ink);
+  outline: 3px solid var(--ui-ring);
+  outline-offset: 2px;
+}
+.book:not(.atlas):not(.memory-album):not(.reader):where(:not(.edy-dialog)) button:disabled {
+  color: var(--ui-ink);
+  background-color: var(--ui-button);
+  opacity: .78;
+  cursor: not-allowed;
+  transform: none;
+}
+.book:is(.station-practice,.blueprint-studio) button :is(span,small,strong) { color: inherit; }
+.book:is(.station-practice,.blueprint-studio) :is(label,summary,h2,h3,h4,p,small) { color: inherit; }
+.book:is(.station-practice,.blueprint-studio) :is(.station-note,.station-intro,.station-eyebrow) { color: #46594b; }
+.book:is(.station-practice,.blueprint-studio) :is(.notice,.blueprint-status,.station-feedback) { color: #744628; }
+.book:is(.station-practice,.blueprint-studio) .station-feedback.success { color: #365e3a; }
+.book:not(.atlas):not(.memory-album):not(.reader) :is(input,textarea,select) {
+  color-scheme: light;
+  color: #28372e;
+  background: #fffdf6;
+  border-color: #87967e;
+  caret-color: #28372e;
+  max-width: 100%;
+}
+.book:not(.atlas):not(.memory-album):not(.reader) :is(input,textarea)::placeholder { color: #586358; opacity: 1; }
+.book:not(.atlas):not(.memory-album):not(.reader) :is(input,textarea,select,summary):focus-visible { outline: 3px solid var(--ui-ring); outline-offset: 2px; }
+.book:not(.atlas):not(.memory-album):not(.reader) select option { color: #28372e; background: #fffdf6; }
+.book:not(.atlas):not(.memory-album):not(.reader) input[type="file"]::file-selector-button {
+  color: #263b30;
+  background: #e3eadb;
+  border: 1px solid #83967d;
+  border-radius: 5px;
+  padding: 8px 12px;
+  margin-inline-end: 10px;
+  cursor: pointer;
+  font: inherit;
+}
+.book:not(.atlas):not(.memory-album):not(.reader) input[type="file"]::file-selector-button:hover { color: #263b30; background: #c8d9bf; }
+.book:is(.station-practice,.blueprint-studio) ::selection { color: #23372c; background: #c6dabc; }
+/* Classic NPC / pause overlays inherit from the dark scene, never from native black. */
+#overlay .panel { color: #fff2db; color-scheme: dark; }
+#overlay .panel button { color: #fff2db; }
+#overlay .panel button:is(:hover,:focus-visible):not(:disabled) { color: #fff2db; background: #544252; }
+#overlay .panel button:active:not(:disabled) { color: #fff2db; background: #392d42; }
+#overlay .panel button:focus-visible { outline: 2px solid #ffdfa7; outline-offset: 2px; }
+@media (forced-colors: active) {
+  .book button:focus-visible, #overlay .panel button:focus-visible { outline-color: Highlight; }
+}

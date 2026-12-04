@@ -1,0 +1,71 @@
+.book{color:#f9efdd;background:#31283e;border:1px solid #d3b899;outline:1px solid #75647e;outline-offset:-5px;padding:0;width:min(650px,94vw);max-height:90dvh;box-shadow:0 16px 60px #19142288;font:16px/1.48 system-ui}.book::backdrop{background:#21192dc7}.book-head{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:14px 22px;background:#392e47;border-bottom:1px solid #736174}.book h2,.book h3{font-family:Georgia,serif;font-weight:500;margin:0}.book h2{font-size:clamp(19px,3vw,28px)}.book-body{padding:18px 22px;overflow:auto;max-height:calc(89dvh - 75px)}.book button,#studio-open,#study-short{border:1px solid #927c91;background:#493a54;color:#fff0dc;padding:7px 12px;font:inherit;margin:3px}.book button:hover,.book button:focus-visible,.book button[aria-pressed=true]{background:#624e67;outline:1px solid #e5cca4}.book button:disabled{opacity:.5}.book label{display:block;margin:12px 0;color:#e9d6ba}.book input,.book textarea,.book select{display:block;width:100%;font:inherit;padding:8px;background:#faf3e7;color:#30263f;border:1px solid #ad99b2}.book textarea{min-height:70px}.book .tools{display:flex;flex-wrap:wrap;align-items:center;gap:4px}.book .lesson-entry,.book .npc-entry,.book .release{padding:12px 0;border-top:1px solid #716078}.npc-entry,.release,.speech{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.npc-entry img{width:40px;image-rendering:pixelated}.speech img{width:72px;image-rendering:pixelated}.speech p{flex:1}.book.conversation{margin:auto auto 4dvh;width:min(760px,94vw)}.conversation .book-body>button{display:block;width:100%;text-align:left}.notice{color:#ffe3ac}.reader{width:min(850px,96vw)}.reader.expanded{width:99vw;max-width:99vw;height:98dvh;max-height:98dvh}.reader .book-body{display:flex;flex-direction:column;gap:6px}.paper-scroll{height:55dvh;min-height:80px;overflow:auto;background:#1e1926;padding:7px}.expanded .paper-scroll{height:73dvh}.paper{position:relative;background:white;margin:0 auto}.paper canvas{display:block;image-rendering:auto}.textLayer{position:absolute;inset:0;overflow:clip;line-height:1;text-align:initial;--min-font-size:1}.textLayer span,.textLayer br{position:absolute;color:transparent;white-space:pre;cursor:text;transform-origin:0 0;font-size:calc(var(--total-scale-factor)*var(--min-font-size)*var(--font-height));transform:rotate(var(--rotate,0deg)) scaleX(var(--scale-x,1)) scale(calc(1 / var(--min-font-size)))}.textLayer .markedContent{display:contents}.textLayer ::selection{background:#8177a77a}#mission-hud{position:absolute;top:3%;left:2%;max-width:72%;background:#30263ee8;padding:4px 9px;color:#faebd7;font:clamp(10px,1.12cqw,16px) system-ui}#study-short{font:inherit;padding:2px 5px}#studio-open{position:absolute;right:3%;bottom:1.5%;font:clamp(10px,1.05cqw,16px) system-ui}#recommended{position:absolute;top:41%;font:clamp(10px,1.15cqw,16px) system-ui;text-shadow:0 1px 4px #241828;background:#312539be;padding:3px 9px}.large .book,.large~dialog{font-size:19px}@media(max-height:550px){.book-head,.book-body{padding:7px 13px}.reader .paper-scroll{height:42dvh}.expanded .paper-scroll{height:53dvh}}
+
+/* Presentation: the entire available viewport belongs to the PDF, not the toolbar. */
+.reader.presentation{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;outline:0;overflow:hidden;background:#100e15}
+.reader.presentation::backdrop{background:#100e15}
+.reader.presentation .book-head{display:none}
+.reader.presentation .book-body{position:absolute;inset:0;width:100%;height:100%;max-height:none;padding:0;overflow:hidden;display:block}
+.reader .paper-scroll{display:flex;flex-direction:column;align-items:stretch;overflow:auto}
+.reader.presentation .paper-scroll{position:absolute;inset:0;width:100%;height:100%;min-height:0;padding:0;background:transparent;scrollbar-gutter:auto}
+.reader .paper{flex:none;margin:auto;overflow:hidden}
+.reader .paper canvas{width:100%!important;height:100%!important;image-rendering:auto}
+.reader-float{position:absolute;top:6px;right:6px;z-index:6;display:flex;gap:4px}
+.reader-float button{margin:0;padding:4px 9px;border-radius:6px;background:#28212de8;border:1px solid #817184;color:#fff4e3;font-size:15px;opacity:.78}
+.reader-float button:hover,.reader-float button:focus-visible{opacity:1;background:#473850}
+.reader.normal .reader-float{position:static;justify-content:flex-end;padding:4px 10px}
+.reader .reader-dock{display:flex;flex-direction:column;gap:4px;align-items:center}
+.reader.normal .paper-scroll{height:55dvh;min-height:80px;padding:7px}
+.reader.presentation .reader-dock{position:absolute;z-index:5;bottom:6px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 12px);flex-direction:row;flex-wrap:wrap;justify-content:center;padding:3px 6px;border:1px solid #74637d;border-radius:8px;background:#231b2eeb;transition:opacity .18s}
+.reader.presentation .tools{justify-content:center;gap:3px}
+.reader.presentation .reader-dock button{font-size:12px;line-height:1.2;padding:5px 8px;margin:1px}
+.reader.presentation .reader-dock span{font-size:12px;padding:0 4px}
+.reader.presentation.controls-idle .reader-dock:not(:hover):not(:focus-within){opacity:0;pointer-events:none}
+.reader.presentation.controls-idle .reader-float button:not(:hover):not(:focus-visible){opacity:.45}
+@media(pointer:coarse){.reader.presentation.controls-idle .reader-dock{opacity:1;pointer-events:auto}}
+@media(prefers-reduced-motion:reduce){.reader.presentation .reader-dock{transition:none}}
+
+
+/* An open cloth-bound field journal, with a photographic endpaper and a ruled leaf. */
+.book.memory-album{width:min(820px,95vw);max-height:94dvh;color:#503f4b;background:#895967;border:2px solid #674451;border-radius:12px 18px 16px 12px;outline:1px dashed #d2a7a6;outline-offset:-6px;box-shadow:0 5px 0 #593a49,0 18px 60px #20142288;padding:9px 12px 14px;animation:open-journal .32s ease-out}
+.memory-album::backdrop{background:#352739c9;backdrop-filter:blur(3px)}
+.memory-album .book-head{background:transparent;border:0;color:#fff1dc;padding:2px 5px 9px}
+.memory-album .book-head h2{font:italic 18px Georgia,serif}
+.memory-album .book-head button{border:1px solid #d5a8ae;background:#754b5b;color:white;border-radius:20px;font-size:13px;padding:3px 14px}
+.memory-album .book-body{display:grid;grid-template-columns:46% 54%;padding:0;max-height:calc(92dvh - 65px);overflow:auto;background:#fff3db;border-radius:5px 12px 9px 5px;border-bottom:3px double #bda88c;box-shadow:0 3px #f2dec1,0 5px #b69a89}
+.diary-index,.diary-page{padding:22px 25px;min-width:0}
+.diary-index{background:linear-gradient(90deg,transparent 91%,#bda48970),radial-gradient(#b79f7e44 .7px,transparent 1px) 0 0/6px 6px,#f3e6cc;border-right:1px solid #ae9383}
+.diary-photo{position:relative;background:#fffbec;padding:5px 5px 3px;margin:0 3px 17px;transform:rotate(-2deg);box-shadow:1px 3px 3px #654c4c36}
+.diary-photo:before{content:'';position:absolute;top:-7px;left:38%;width:25%;height:13px;background:repeating-linear-gradient(45deg,#d7958980 0 4px,#edb7a490 4px 8px);transform:rotate(4deg)}
+.diary-print{display:block;width:100%;image-rendering:pixelated}
+.diary-photo figcaption{text-align:center;font:italic 13px Georgia,serif;color:#756055;padding:4px}
+.diary-label{font:700 10px/1.4 system-ui;letter-spacing:.17em;color:#805665}
+.memory-album .diary-index h3{font:italic 27px/1.2 Georgia,serif;margin:3px 0 12px}
+.diary-list{display:grid;gap:3px;max-height:230px;overflow:auto}
+.memory-album .diary-list button{display:grid;grid-template-columns:22px 1fr 16px;gap:5px;align-items:baseline;text-align:left;margin:0;color:#5e4a4d;border:0;border-bottom:1px dashed #cdb9a4;background:transparent;font:14px/1.35 Georgia,serif;padding:9px 4px}
+.memory-album .diary-list button[aria-current=page]{background:#dfb9ae66;border-left:3px solid #9a6170}
+.diary-num,.diary-symbol{font:12px Georgia,serif;color:#805462}
+.diary-page{position:relative;display:flex;align-items:flex-start;flex-direction:column;min-height:375px;padding:35px 32px 17px;background:linear-gradient(90deg,#b5977750,transparent 8%),repeating-linear-gradient(transparent 0 24px,#d8c6b23d 24px 25px),#fff6e3}
+.diary-page:before{content:'';position:absolute;right:23px;top:0;width:16px;height:37px;background:#ae788c;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.diary-sticker{margin:15px 0 10px;background:#f2dcba;border:4px solid #fffdf1;box-shadow:0 2px 0 #bba995;border-radius:48% 46% 43% 54%;transform:rotate(-6deg);padding:5px 12px}
+.diary-sticker img{width:58px;height:58px;object-fit:contain;image-rendering:pixelated;display:block}
+.memory-album .diary-page h3{font:clamp(23px,3vw,34px)/1.05 Georgia,serif;letter-spacing:-.035em;color:#56404b;margin:5px 0 12px;overflow-wrap:anywhere}
+.diary-seal{border:1px dashed currentColor;background:#e6e9cd;color:#486452;border-radius:4px;padding:3px 9px;font:600 12px system-ui;transform:rotate(-2deg)}
+[data-state=current] .diary-seal{color:#865336;background:#f6dfaf}
+[data-state=future] .diary-seal{color:#705e80;background:#e9deed}
+.diary-note{font:16px/1.55 Georgia,serif;margin:17px 0}
+.memory-album .diary-page button{background:#865665;color:#fff7e6;border:1px solid #714654;border-radius:6px;padding:8px 16px;margin:0;font-size:14px}
+.diary-hint{margin:8px 0;color:#705e63;font:12px/1.45 system-ui}
+.diary-page footer{align-self:center;margin:auto 0 0;padding-top:15px;color:#816e6a;letter-spacing:.15em;font:12px Georgia,serif}
+.memory-album button:focus-visible{outline:3px solid #533e71;outline-offset:-3px}
+.memory-album .diary-list button:hover{background:#eed3c3}
+@keyframes open-journal{from{opacity:0;transform:translateY(8px) scale(.975)}}
+@media(max-width:600px){.memory-album .book-body{grid-template-columns:1fr}.diary-index,.diary-page{padding:16px 20px}.diary-photo{float:right;width:39%;margin:2px 0 10px 12px}.diary-list{clear:both;max-height:105px}.diary-page{min-height:265px;border-top:2px double #ceb89e}.diary-sticker{position:absolute;right:40px;top:0}.diary-sticker img{width:30px;height:30px}.diary-page>.diary-label{margin-bottom:30px}}
+@media(prefers-reduced-motion:reduce){.book.memory-album{animation:none}}
+body:has(.reduced) .memory-album{animation:none}
+.diary-sprig{width:78px;height:auto;image-rendering:pixelated;align-self:flex-end;margin:auto -8px -15px 0;pointer-events:none}
+.diary-page footer{margin:0;align-self:center}
+@media(max-height:550px){.diary-sprig{width:48px}}
+
+/* Expansão: atlas e prática livre. */
+.expansion .book-body{display:flex;flex-direction:column;gap:10px}.expansion .book-body>p{margin:3px 0}.expansion .book-body>small{color:#dcc6a8}.atlas-graph{display:grid;gap:12px}.atlas-home{justify-self:center;min-height:42px}.atlas-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:9px}.atlas-card{border:1px solid #7b6d86;border-top:4px solid var(--region-color);padding:12px;border-radius:7px;background:#3b3148;display:flex;flex-direction:column;gap:5px}.atlas-card.highlight{outline:2px solid var(--region-color)}.atlas-card h3{font-size:19px}.atlas-card p{margin:3px 0;font-size:14px}.atlas-symbol{font-size:25px;color:var(--region-color)}.atlas-future{font-size:12px;color:#dfc8ac;margin-top:auto}.atlas-stops button,.practice-controls button{min-height:40px}.practice-controls{display:grid;gap:5px}.practice-feedback{color:#ffe2aa;min-height:1.2em}.movement-board{display:grid;grid-template-columns:repeat(3,48px);gap:4px;align-self:center}.movement-board span{height:48px;display:grid;place-items:center;background:#4e455f;border:1px solid #897e98;border-radius:6px;font-size:27px;color:#ffe4a9}.startup-message{position:absolute;bottom:0;left:0;right:0;text-align:center;background:#f8f5ef;color:#4a3b50;font:14px system-ui;padding:6px;margin:0}.startup-message button{margin-left:8px}
+.sort-area{display:grid;gap:12px}.sort-items{display:flex;flex-wrap:wrap;gap:6px}.sort-items button{min-height:42px}.sort-bins{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sort-bin{border:1px dashed #b8a7b9;border-radius:8px;min-height:90px;padding:8px;background:#3b3148;display:flex;flex-direction:column}.sort-bin button{min-height:42px}.sort-bin small{padding:3px 7px;color:#dac5ae}.sort-bin p{margin:3px 7px;color:#c7dfbc;font-size:14px}
