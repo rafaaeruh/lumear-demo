@@ -19,11 +19,17 @@ export function journalEntry(){
  return {v,p,station,steps,activity};
 }
 type Spot={region:string;kind:string;x:number;y:number;name:string};
-export function findSpot(station:string,here:string,world):Spot|undefined{
+// Resolving a region must not generate a map or calculate resident coordinates.
+function stationLocation(station:string|undefined){
  if(!station)return;
  const kind=station.replace(/^npc:/,''),person=station.startsWith('npc:');
- const room=person&&rooms.find(r=>r.guests.some(([n,,,,slot])=>n===kind&&routineEpoch('village')%3===slot));
- let region=room?.id|| (person?(regionOf(kind)||'village'):Object.keys(maps).find(k=>maps[k].props.some(([n])=>n===kind)));
+ const room=person?rooms.find(r=>r.guests.some(([n,,,,slot])=>n===kind&&routineEpoch('village')%3===slot)):undefined;
+ const region=room?.id||(person?(regionOf(kind)||(maps.village.actors.some(([name])=>name===kind)?'village':undefined)):Object.keys(maps).find(k=>maps[k].props.some(([n])=>n===kind)));
+ return {kind,person,room,region};
+}
+export function findSpot(station:string,here:string,world):Spot|undefined{
+ const location=stationLocation(station);if(!location)return;
+ const {kind,person,room,region}=location;
  if(!region)return;
  const live=here===region&&world?.entities.find(e=>e.kind===kind);
  const m=maps[region],row=m?.props.find(([n])=>n===kind);
@@ -34,9 +40,9 @@ export function findSpot(station:string,here:string,world):Spot|undefined{
 }
 const regionName=id=>maps[id]?.name||byId[id]?.name||id;
 export function missionRegion(station:string,here:string,world){
- const spot=findSpot(station,here,world);
- if(!spot)return '';
- return byId[spot.region]?maps.village.name:regionName(spot.region);
+ const region=stationLocation(station)?.region;
+ if(!region)return '';
+ return byId[region]?maps.village.name:regionName(region);
 }
 const directions={north:'norte',south:'sul',east:'leste',west:'oeste'};
 function regionRoute(start,end){
@@ -69,19 +75,25 @@ function destinationPicture(world,spot){
 }
 export function openJournal(player,world,getWorld,onMark,close){
  const entry=journalEntry();if(!entry){close();return}
- const {v,p,station,steps,activity}=entry,spot=findSpot(station,player.id,world);
+ const {v,p,station,steps,activity}=entry,location=stationLocation(station);
  const d=sheet('Diário da missão',close,'field-journal');
  d.body.append(node('small','CAPÍTULO '+(state.order.indexOf(v.lesson)+1)+' · '+v.module),node('h3',v.title),node('p',v.objective),node('h4','O próximo passo'),node('p',next(v,p)));
  if(activity)d.body.append(node('p',activity.instructions));
- if(spot){
-   if(art[spot.kind+'0']){
-     const pic=node('img');
-     pic.src=artUrl('portrait-'+spot.kind+'0');
-     pic.alt=spot.name;pic.className='journal-face';d.body.prepend(pic);
-   }else{
-     const local=getWorld(spot.region);
-     if(local?.ground)d.body.prepend(destinationPicture(local,spot));
-   }
+ if(location?.region){
+   d.body.append(node('p','Região: '+regionName(location.region)));
+   // The illustration is optional. Never construct another world from the journal.
+   try{
+     const {kind,region,person}=location;
+     if(person&&art[kind+'0']){
+       const pic=node('img');
+       pic.src=artUrl('portrait-'+kind+'0');
+       pic.alt=kind;pic.className='journal-face';d.body.prepend(pic);
+     }else{
+       const local=region===player.id?world:getWorld(region);
+       const entity=local?.entities?.find(e=>e.kind===kind);
+       if(local?.ground&&entity)d.body.prepend(destinationPicture(local,{region,kind,x:entity.x,y:entity.y,name:destinationLabel(station)}));
+     }
+   }catch(error){console.warn('Lumear: ilustração do diário indisponível',error)}
  }
  d.body.append(node('h4','Etapas · '+steps.filter(t=>t.done).length+' de '+steps.length));
  const list=node('ul');for(const t of steps)list.append(node('li',(t.done?'✓ ':'○ ')+t.name));d.body.append(list);
