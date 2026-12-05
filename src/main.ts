@@ -628,12 +628,30 @@ let marked,markedStation,markedWorld,markedHop;
 function eventContext(){return {world,ox:cx,oy:cy,player:s,sound:tone}}
 function exploring(){return phase==='world'&&lock<=0&&!document.hidden&&!document.querySelector('dialog[open]')&&maps[s.id]}
 function journal(){
- if(phase!=='world'||!active())return;
- external(close=>openJournal(s,world,id=>{
-   if(id===s.id)return world;
-   if(byId[id])return interior(byId[id],routineEpoch('village'),routineEpoch('village'));
-   if(maps[id])return forest(id,s.forestSeed);
- },spot=>{markedWorld=null;marked=spot;markedStation=journalEntry()?.station},close));
+ if(phase!=='world'||!active()||document.querySelector('dialog[open]'))return;
+ external(close=>{
+   const existing=new Set(document.querySelectorAll('dialog'));
+   try{
+     openJournal(s,world,id=>{
+       if(id===s.id)return world;
+       // Use only already-loaded maps; opening the book must not render a new region.
+       if(maps[id]){
+         const key=id+":"+routineEpoch(id)+":"+(id==="village"?0:s.forestSeed)+':'+(id==='grove'&&passageOpen());
+         return cache[key];
+       }
+     },spot=>{markedWorld=null;marked=spot;markedStation=journalEntry()?.station},close);
+   }catch(error){
+     console.error('Lumear: falha ao abrir o diário da missão',error);
+     for(const dialog of document.querySelectorAll<HTMLDialogElement>('dialog')){
+       if(!existing.has(dialog)){if(dialog.open)dialog.close();else dialog.remove()}
+     }
+     close();
+     // Report the error without blocking movement or losing saved progress.
+     const notice=el("mission-notice");
+     notice.replaceChildren(node("span","Não foi possível abrir o diário. Tente novamente."));
+     notice.hidden=false;noticeSeconds=5;
+   }
+ });
 }
 if(import.meta.env.DEV)(window as any).lumearAmbient={
  ids:ambientCatalog.map(e=>e.id),settings:encounterSettings,
@@ -1284,7 +1302,11 @@ function scheduleMissionHide(){
   window.clearTimeout(missionHideTimer);
   missionHideTimer=window.setTimeout(()=>setMissionExpanded(false),3000);
 }
-missionIcon.onclick=()=>{hideBookHint();setMissionExpanded(Boolean(missionDetails.hidden))};
+missionIcon.onclick=()=>{
+ if(phase!=="world"||document.querySelector("dialog[open]"))return;
+ hideBookHint();
+ setMissionExpanded(Boolean(missionDetails.hidden));
+};
 missionHud.onpointerenter=()=>window.clearTimeout(missionHideTimer);
 missionHud.onpointerleave=()=>{
   if(!missionHud.querySelector(":focus-visible"))scheduleMissionHide();
@@ -1293,7 +1315,11 @@ missionHud.addEventListener("focusin",()=>window.clearTimeout(missionHideTimer))
 missionHud.addEventListener("focusout",event=>{
   if(!missionHud.contains(event.relatedTarget as Node)&&!missionHud.matches(":hover"))scheduleMissionHide();
 });
-function openBookMission(){hideBookHint();setMissionExpanded(false);missionIcon.focus();if(stoneAvailable())stoneDirections();else if(demoMission())demoInvitation();else journal()}
+function openBookMission(){
+ if(phase!=="world"||missionHud.hidden||document.querySelector("dialog[open]"))return;
+ hideBookHint();setMissionExpanded(false);missionIcon.focus();
+ if(stoneAvailable())stoneDirections();else if(demoMission())demoInvitation();else journal();
+}
 el("mission-journal").onclick=openBookMission;
 el("study-short").onclick=()=>{if(phase==="world")external(study)};
 (el("title-logo") as HTMLImageElement).src=artUrl("title-logo");
